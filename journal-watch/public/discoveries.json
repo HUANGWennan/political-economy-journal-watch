@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-30T20:16:51.587372Z",
-  "total_historical_articles": 508,
-  "new_this_run": 0,
+  "generated_utc": "2026-12-02T04:32:19.168025Z",
+  "total_historical_articles": 515,
+  "new_this_run": 7,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 0,
+    "Economic Systems Research": 1,
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 0,
-    "Review of Political Economy": 0,
+    "New Political Economy": 1,
+    "Review of Political Economy": 5,
     "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
@@ -27,7 +27,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Journal of Political Economy",
@@ -42,12 +42,12 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 5
     },
     {
       "journal": "Structural Change and Economic Dynamics",
@@ -57,6 +57,69 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "78e2b20c9095aabf726da4bf",
+      "journal": "Economic Systems Research",
+      "title": "Comparing multi-regional input–output databases from multiple perspectives: an extended Jensen-Shannon divergence decomposition approach",
+      "doi": "10.1080/09535314.2026.2758690",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2758690?af=R",
+      "feed_date": "2026-11-26T08:07:50Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "76350bcf5d2b24a2c0036b2f",
+      "journal": "New Political Economy",
+      "title": "Death by a thousand cuts? The simultaneous resilience and weakening of neoliberalism as a governing paradigm in Australia",
+      "doi": "10.1080/13563467.2026.2769494",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2769494?af=R",
+      "feed_date": "2026-11-30T07:42:21Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "639c2aee873e2b0a0ed38667",
+      "journal": "Review of Political Economy",
+      "title": "How the ‘Culture Wars’ Thwart Shared Prosperity in the US Economy",
+      "doi": "10.1080/09538259.2026.2762126",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2762126?af=R",
+      "feed_date": "2026-12-01T10:35:32Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "e50b330e55cc73a315bed1c4",
+      "journal": "Review of Political Economy",
+      "title": "Uncertainty, Equilibrium and Effective Demand: Contrasting Visions of Paul Davidson and Pierangelo Garegnani",
+      "doi": "10.1080/09538259.2026.2765751",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765751?af=R",
+      "feed_date": "2026-12-01T03:06:49Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "4c159b5e21558172fbd41dfd",
+      "journal": "Review of Political Economy",
+      "title": "Affordable Housing as a Pillar of Social Stability and Democratic Resilience: Lessons from Austria and Vienna",
+      "doi": "10.1080/09538259.2026.2764751",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764751?af=R",
+      "feed_date": "2026-12-01T01:44:12Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "8d7f0542b1b3f451a9413ed6",
+      "journal": "Review of Political Economy",
+      "title": "A Test of the Monopoly Money Model of Price Level Determination",
+      "doi": "10.1080/09538259.2026.2758799",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2758799?af=R",
+      "feed_date": "2026-12-01T01:43:29Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
+    {
+      "id": "a00404c9927ac7285337da9f",
+      "journal": "Review of Political Economy",
+      "title": "Financing, Growth and Institutional Capacities of the State. Comments on the Article ‘Challenges for Mexico’s Growth Policy' by Pablo Ruiz Nápoles",
+      "doi": "10.1080/09538259.2026.2754778",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2754778?af=R",
+      "feed_date": "2026-11-26T08:15:59Z",
+      "first_seen_utc": "2026-12-02T04:32:19.168025Z"
+    },
     {
       "id": "fc0dfe29ea7aa54918979733",
       "journal": "International Journal of Political Economy",
@@ -4353,7 +4416,7 @@
     {
       "id": "5c14027b6b3882d3df9162d9",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Digital Innovation and NextGenerationEU: Spatial Patterns in Italian Local Government Performance",
+      "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761?dgcid=rss_sd_all",
       "feed_date": null,

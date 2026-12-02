@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-30T20:16:51.587372+00:00",
+  "generated_utc": "2026-12-02T04:32:19.168025+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "latest_feed_date": "2026-09-23T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -69,7 +69,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -80,11 +80,17 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
-      "latest_feed_date": "2026-10-23T12:32:35Z",
-      "possibly_stale": true,
-      "total_feed_items": 26,
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "latest_feed_date": "2026-11-26T08:07:50Z",
+      "possibly_stale": false,
+      "total_feed_items": 27,
       "items": [
+        {
+          "title": "Comparing multi-regional input–output databases from multiple perspectives: an extended Jensen-Shannon divergence decomposition approach",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2758690?af=R",
+          "doi": "10.1080/09535314.2026.2758690",
+          "feed_date": "2026-11-26T08:07:50Z"
+        },
         {
           "title": "A new method to reconcile inconsistent data with an application to 2017 regional EU NUTS2 trade-linked world input–output tables",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2737949?af=R",
@@ -134,7 +140,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "latest_feed_date": "2026-11-22T07:44:19Z",
       "possibly_stale": false,
       "total_feed_items": 17,
@@ -248,7 +254,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": false,
       "total_feed_items": 62,
@@ -312,12 +318,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
           "doi": "10.1080/02692171.2026.2737108",
           "feed_date": "2026-09-25T05:02:24Z"
-        },
-        {
-          "title": "Environmental impacts of trade and FDI: a scoping review",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2709363?af=R",
-          "doi": "10.1080/02692171.2026.2709363",
-          "feed_date": "2026-09-02T09:59:48Z"
         }
       ],
       "filtered_or_capped": false,
@@ -326,11 +326,17 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
-      "latest_feed_date": "2026-11-21T06:13:56Z",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "latest_feed_date": "2026-11-30T07:42:21Z",
       "possibly_stale": false,
-      "total_feed_items": 102,
+      "total_feed_items": 103,
       "items": [
+        {
+          "title": "Death by a thousand cuts? The simultaneous resilience and weakening of neoliberalism as a governing paradigm in Australia",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2769494?af=R",
+          "doi": "10.1080/13563467.2026.2769494",
+          "feed_date": "2026-11-30T07:42:21Z"
+        },
         {
           "title": "Disaggregating workplace domination: supervision, governance, and ownership",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2759585?af=R",
@@ -554,11 +560,41 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
-      "latest_feed_date": "2026-11-24T08:59:30Z",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "latest_feed_date": "2026-12-01T10:35:32Z",
       "possibly_stale": false,
-      "total_feed_items": 151,
+      "total_feed_items": 156,
       "items": [
+        {
+          "title": "How the ‘Culture Wars’ Thwart Shared Prosperity in the US Economy",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2762126?af=R",
+          "doi": "10.1080/09538259.2026.2762126",
+          "feed_date": "2026-12-01T10:35:32Z"
+        },
+        {
+          "title": "Uncertainty, Equilibrium and Effective Demand: Contrasting Visions of Paul Davidson and Pierangelo Garegnani",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765751?af=R",
+          "doi": "10.1080/09538259.2026.2765751",
+          "feed_date": "2026-12-01T03:06:49Z"
+        },
+        {
+          "title": "Affordable Housing as a Pillar of Social Stability and Democratic Resilience: Lessons from Austria and Vienna",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764751?af=R",
+          "doi": "10.1080/09538259.2026.2764751",
+          "feed_date": "2026-12-01T01:44:12Z"
+        },
+        {
+          "title": "A Test of the Monopoly Money Model of Price Level Determination",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2758799?af=R",
+          "doi": "10.1080/09538259.2026.2758799",
+          "feed_date": "2026-12-01T01:43:29Z"
+        },
+        {
+          "title": "Financing, Growth and Institutional Capacities of the State. Comments on the Article ‘Challenges for Mexico’s Growth Policy' by Pablo Ruiz Nápoles",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2754778?af=R",
+          "doi": "10.1080/09538259.2026.2754778",
+          "feed_date": "2026-11-26T08:15:59Z"
+        },
         {
           "title": "The Institutional Determinants of Liquidity",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2763764?af=R",
@@ -768,36 +804,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2736837?af=R",
           "doi": "10.1080/09538259.2026.2736837",
           "feed_date": "2026-09-29T08:34:08Z"
-        },
-        {
-          "title": "The General Theory is a ‘Difficult’ Book",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2724140?af=R",
-          "doi": "10.1080/09538259.2026.2724140",
-          "feed_date": "2026-09-23T01:56:48Z"
-        },
-        {
-          "title": "Broken Promises in Greece: Institutional Design and Economic Outcomes of Troikonomics",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2729815?af=R",
-          "doi": "10.1080/09538259.2026.2729815",
-          "feed_date": "2026-09-23T01:55:07Z"
-        },
-        {
-          "title": "Threads of the Invisible Hand: A Review of Hayek’s Bastards",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2726921?af=R",
-          "doi": "10.1080/09538259.2026.2726921",
-          "feed_date": "2026-09-15T09:47:30Z"
-        },
-        {
-          "title": "Monetary Austerity within Economic War Machine: The Unexpected Lessons of Russia’s Invasion of Ukraine",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2724142?af=R",
-          "doi": "10.1080/09538259.2026.2724142",
-          "feed_date": "2026-09-15T09:23:27Z"
-        },
-        {
-          "title": "Critical Analysis of Keynes’s Optimism Regarding the Very Long Run: Economic Possibilities and Political Impossibilities of Capital Accumulation",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2724137?af=R",
-          "doi": "10.1080/09538259.2026.2724137",
-          "feed_date": "2026-09-10T09:54:46Z"
         }
       ],
       "filtered_or_capped": true,
@@ -806,7 +812,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 43,
@@ -854,8 +860,8 @@
           "feed_date": null
         },
         {
-          "title": "Corrigendum to “The Kuznets curse: Rethinking inequality and development through political conflict in Brazil” [Structural Change and Economic Dynamics 80 (2026) 332-351]",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827?dgcid=rss_sd_all",
+          "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -902,8 +908,20 @@
           "feed_date": null
         },
         {
+          "title": "Corrigendum to “The Kuznets curse: Rethinking inequality and development through political conflict in Brazil” [Structural Change and Economic Dynamics 80 (2026) 332-351]",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
           "title": "Energy intensity and carbon adjustment: threshold estimates and structural heterogeneity",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001839?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "The profitability of bank capital and household debt",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1036,18 +1054,6 @@
         {
           "title": "Inequality and agricultural structural change: Evidence from macro and microdata, 1950-present",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001426?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Functional income distribution and labor productivity: The capital deepening channel",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001451?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "The profitability of bank capital and household debt",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

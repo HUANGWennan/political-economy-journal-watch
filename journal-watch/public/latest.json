@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-11-30T20:16:51.587372+00:00",
+  "generated_utc": "2026-12-02T04:32:19.168025+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,14 +287,23 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 26,
-      "latest_feed_date": "2026-10-23T12:32:35Z",
-      "possibly_stale": true,
+      "items_count": 27,
+      "latest_feed_date": "2026-11-26T08:07:50Z",
+      "possibly_stale": false,
       "items": [
+        {
+          "title": "Comparing multi-regional input–output databases from multiple perspectives: an extended Jensen-Shannon divergence decomposition approach",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2758690?af=R",
+          "identifier": "doi:10.1080/09535314.2026.2758690",
+          "doi": "10.1080/09535314.2026.2758690",
+          "feed_date": "2026-11-26T08:07:50Z",
+          "raw_date": "2026-11-26T08:07:50Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "A new method to reconcile inconsistent data with an application to 2017 regional EU NUTS2 trade-linked world input–output tables",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2737949?af=R",
@@ -534,7 +543,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -700,7 +709,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1271,14 +1280,23 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 102,
-      "latest_feed_date": "2026-11-21T06:13:56Z",
+      "items_count": 103,
+      "latest_feed_date": "2026-11-30T07:42:21Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Death by a thousand cuts? The simultaneous resilience and weakening of neoliberalism as a governing paradigm in Australia",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2769494?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2769494",
+          "doi": "10.1080/13563467.2026.2769494",
+          "feed_date": "2026-11-30T07:42:21Z",
+          "raw_date": "2026-11-30T07:42:21Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Disaggregating workplace domination: supervision, governance, and ownership",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2759585?af=R",
@@ -2202,14 +2220,59 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 151,
-      "latest_feed_date": "2026-11-24T08:59:30Z",
+      "items_count": 156,
+      "latest_feed_date": "2026-12-01T10:35:32Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "How the ‘Culture Wars’ Thwart Shared Prosperity in the US Economy",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2762126?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2762126",
+          "doi": "10.1080/09538259.2026.2762126",
+          "feed_date": "2026-12-01T10:35:32Z",
+          "raw_date": "2026-12-01T10:35:32Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Uncertainty, Equilibrium and Effective Demand: Contrasting Visions of Paul Davidson and Pierangelo Garegnani",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765751?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2765751",
+          "doi": "10.1080/09538259.2026.2765751",
+          "feed_date": "2026-12-01T03:06:49Z",
+          "raw_date": "2026-12-01T03:06:49Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Affordable Housing as a Pillar of Social Stability and Democratic Resilience: Lessons from Austria and Vienna",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764751?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2764751",
+          "doi": "10.1080/09538259.2026.2764751",
+          "feed_date": "2026-12-01T01:44:12Z",
+          "raw_date": "2026-12-01T01:44:12Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "A Test of the Monopoly Money Model of Price Level Determination",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2758799?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2758799",
+          "doi": "10.1080/09538259.2026.2758799",
+          "feed_date": "2026-12-01T01:43:29Z",
+          "raw_date": "2026-12-01T01:43:29Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Financing, Growth and Institutional Capacities of the State. Comments on the Article ‘Challenges for Mexico’s Growth Policy' by Pablo Ruiz Nápoles",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2754778?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2754778",
+          "doi": "10.1080/09538259.2026.2754778",
+          "feed_date": "2026-11-26T08:15:59Z",
+          "raw_date": "2026-11-26T08:15:59Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "The Institutional Determinants of Liquidity",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2763764?af=R",
@@ -3574,7 +3637,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-11-30T20:16:51.587372+00:00",
+      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
@@ -3646,13 +3709,13 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
-          "title": "Corrigendum to “The Kuznets curse: Rethinking inequality and development through political conflict in Brazil” [Structural Change and Economic Dynamics 80 (2026) 332-351]",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827",
+          "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761",
           "doi": null,
           "feed_date": null,
           "raw_date": "",
-          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Marc Morgan, Pedro H.G.F Souza</p>"
+          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Barbara Ermini, Silvia Mattiozzi, Raffaella Santolini</p>"
         },
         {
           "title": "Climate physical risk exposure and public finance vulnerability",
@@ -3718,6 +3781,15 @@
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Nobuya Haraguchi, Roman Stöllinger</p>"
         },
         {
+          "title": "Corrigendum to “The Kuznets curse: Rethinking inequality and development through political conflict in Brazil” [Structural Change and Economic Dynamics 80 (2026) 332-351]",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001827",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Marc Morgan, Pedro H.G.F Souza</p>"
+        },
+        {
           "title": "Energy intensity and carbon adjustment: threshold estimates and structural heterogeneity",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001839?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001839",
@@ -3725,6 +3797,15 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Ipek Akad</p>"
+        },
+        {
+          "title": "The profitability of bank capital and household debt",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Hyun Woong Park</p>"
         },
         {
           "title": "How digital intelligence drives corporate green innovation: Evidence from China",
@@ -3934,15 +4015,6 @@
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Marco Amendola, Francesco Ruggeri</p>"
         },
         {
-          "title": "The profitability of bank capital and household debt",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Hyun Woong Park</p>"
-        },
-        {
           "title": "Divergence: Unconditional, Conditional and in OECD",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967",
@@ -3950,15 +4022,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 20 November 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Chander Kant</p>"
-        },
-        {
-          "title": "Digital Innovation and NextGenerationEU: Spatial Patterns in Italian Local Government Performance",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001761",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 12 October 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Barbara Ermini, Silvia Mattiozzi, Raffaella Santolini</p>"
         },
         {
           "title": "Impacts of Public-Private International Sustainable Finance on Achieving Global Climate Goals Through Innovation and Technology Diffusion",
