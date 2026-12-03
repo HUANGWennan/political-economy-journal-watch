@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-02T04:32:19.168025+00:00",
+  "generated_utc": "2026-12-03T09:05:20.068976+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-09-23T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -69,7 +69,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -80,7 +80,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-11-26T08:07:50Z",
       "possibly_stale": false,
       "total_feed_items": 27,
@@ -140,11 +140,17 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
-      "latest_feed_date": "2026-11-22T07:44:19Z",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "latest_feed_date": "2026-12-01T11:46:24Z",
       "possibly_stale": false,
-      "total_feed_items": 17,
+      "total_feed_items": 18,
       "items": [
+        {
+          "title": "Systemic Socialism and Iterative Planning: New Approaches to Incentives and the Central–Decentral Interface",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2760261?af=R",
+          "doi": "10.1080/08911916.2026.2760261",
+          "feed_date": "2026-12-01T11:46:24Z"
+        },
         {
           "title": "Bande à part: Uneven GVC Integration and the Core–Periphery Divide in the European Union",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2754834?af=R",
@@ -254,7 +260,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": false,
       "total_feed_items": 62,
@@ -326,7 +332,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-11-30T07:42:21Z",
       "possibly_stale": false,
       "total_feed_items": 103,
@@ -560,7 +566,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": "2026-12-01T10:35:32Z",
       "possibly_stale": false,
       "total_feed_items": 156,
@@ -812,7 +818,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-02T04:32:19.168025+00:00",
+      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 43,

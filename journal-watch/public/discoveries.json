@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-02T04:32:19.168025Z",
-  "total_historical_articles": 515,
-  "new_this_run": 7,
+  "generated_utc": "2026-12-03T09:05:20.068976Z",
+  "total_historical_articles": 516,
+  "new_this_run": 1,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 1,
-    "International Journal of Political Economy": 0,
+    "Economic Systems Research": 0,
+    "International Journal of Political Economy": 1,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 1,
-    "Review of Political Economy": 5,
+    "New Political Economy": 0,
+    "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
@@ -27,12 +27,12 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Review of Applied Economics",
@@ -42,12 +42,12 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 5
+      "new": 0
     },
     {
       "journal": "Structural Change and Economic Dynamics",
@@ -57,6 +57,15 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "02ccd4b6cd826942ca0c5d67",
+      "journal": "International Journal of Political Economy",
+      "title": "Systemic Socialism and Iterative Planning: New Approaches to Incentives and the Central–Decentral Interface",
+      "doi": "10.1080/08911916.2026.2760261",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2760261?af=R",
+      "feed_date": "2026-12-01T11:46:24Z",
+      "first_seen_utc": "2026-12-03T09:05:20.068976Z"
+    },
     {
       "id": "78e2b20c9095aabf726da4bf",
       "journal": "Economic Systems Research",
