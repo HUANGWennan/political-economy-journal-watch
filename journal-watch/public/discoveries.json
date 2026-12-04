@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-03T09:05:20.068976Z",
-  "total_historical_articles": 516,
-  "new_this_run": 1,
+  "generated_utc": "2026-12-04T15:59:37.451118Z",
+  "total_historical_articles": 519,
+  "new_this_run": 3,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
-    "International Journal of Political Economy": 1,
+    "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 0
+    "Structural Change and Economic Dynamics": 3
   },
   "feeds": [
     {
@@ -32,7 +32,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Review of Applied Economics",
@@ -52,11 +52,38 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 0
+      "new": 3
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "1041ec48d6bc9885029e7e0f",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990-2023)",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-04T15:59:37.451118Z"
+    },
+    {
+      "id": "1ae37008003d40458bddd749",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Impacts of multi-channel public appeals on urban environmental efficiency: Evidence from China",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002067?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-04T15:59:37.451118Z"
+    },
+    {
+      "id": "f78314407123abc3daa20dfb",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "The Road to Jobs Expansion: Vertical Spillover Effect of the Implementation of China's Anti-Monopoly Law",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-04T15:59:37.451118Z"
+    },
     {
       "id": "02ccd4b6cd826942ca0c5d67",
       "journal": "International Journal of Political Economy",

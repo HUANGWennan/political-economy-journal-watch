@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-03T09:05:20.068976+00:00",
+  "generated_utc": "2026-12-04T15:59:37.451118+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-09-23T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -69,7 +69,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -80,7 +80,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-11-26T08:07:50Z",
       "possibly_stale": false,
       "total_feed_items": 27,
@@ -140,7 +140,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-12-01T11:46:24Z",
       "possibly_stale": false,
       "total_feed_items": 18,
@@ -260,7 +260,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": false,
       "total_feed_items": 62,
@@ -332,7 +332,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-11-30T07:42:21Z",
       "possibly_stale": false,
       "total_feed_items": 103,
@@ -552,12 +552,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2727432?af=R",
           "doi": "10.1080/13563467.2026.2727432",
           "feed_date": "2026-09-07T06:14:09Z"
-        },
-        {
-          "title": "Why household electrification in Rwanda outpaced Papua New Guinea (2000–2025): statecraft, derisking and dependency in the pursuit of universal energy access",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2727441?af=R",
-          "doi": "10.1080/13563467.2026.2727441",
-          "feed_date": "2026-09-05T05:48:00Z"
         }
       ],
       "filtered_or_capped": false,
@@ -566,7 +560,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": "2026-12-01T10:35:32Z",
       "possibly_stale": false,
       "total_feed_items": 156,
@@ -818,10 +812,10 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-03T09:05:20.068976+00:00",
+      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 43,
+      "total_feed_items": 46,
       "items": [
         {
           "title": "The diffusion of augmentative digital technologies and firm innovation mode: <em>Employee level evidence from Danish regions</em>",
@@ -862,6 +856,24 @@
         {
           "title": "Beyond gravity: Geopolitics and multilayer network dependence in global edible oil trade",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001876?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990-2023)",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Impacts of multi-channel public appeals on urban environmental efficiency: Evidence from China",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002067?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "The Road to Jobs Expansion: Vertical Spillover Effect of the Implementation of China's Anti-Monopoly Law",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1042,24 +1054,6 @@
         {
           "title": "Contractionary effects of foreign price shocks (and potentially expansionary effects of inflation)",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600144X?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Deep Free Trade Agreements and Global Value Chain Trade Networks",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001463?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Capability reproduction and industrial persistence: Relocation thresholds, fragmentation, and structural change",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001499?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Inequality and agricultural structural change: Evidence from macro and microdata, 1950-present",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001426?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }
