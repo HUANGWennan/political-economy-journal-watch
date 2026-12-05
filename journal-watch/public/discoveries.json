@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-04T15:59:37.451118Z",
-  "total_historical_articles": 519,
-  "new_this_run": 3,
+  "generated_utc": "2026-12-05T16:24:21.821906Z",
+  "total_historical_articles": 521,
+  "new_this_run": 2,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
@@ -11,7 +11,7 @@
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 3
+    "Structural Change and Economic Dynamics": 2
   },
   "feeds": [
     {
@@ -52,11 +52,29 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 3
+      "new": 2
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "1b4b90018d7af3708642c788",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "AI for All or AI for the Few? Firm Size and the Unequal Diffusion of Artificial Intelligence in Europe",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-05T16:24:21.821906Z"
+    },
+    {
+      "id": "198374c0c137982f4c31878d",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "A World Trade Model with mobile labor: Preparing for future global migration",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600192X?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-05T16:24:21.821906Z"
+    },
     {
       "id": "1041ec48d6bc9885029e7e0f",
       "journal": "Structural Change and Economic Dynamics",

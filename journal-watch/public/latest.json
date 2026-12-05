@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-04T15:59:37.451118+00:00",
+  "generated_utc": "2026-12-05T16:24:21.821906+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -543,7 +543,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -718,13 +718,13 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
       "items_count": 62,
       "latest_feed_date": "2026-11-20T02:09:11Z",
-      "possibly_stale": false,
+      "possibly_stale": true,
       "items": [
         {
           "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
@@ -1289,7 +1289,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2229,7 +2229,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3646,11 +3646,11 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-04T15:59:37.451118+00:00",
+      "checked_utc": "2026-12-05T16:24:21.821906+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 46,
+      "items_count": 48,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
@@ -3716,6 +3716,24 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
+        },
+        {
+          "title": "AI for All or AI for the Few? Firm Size and the Unequal Diffusion of Artificial Intelligence in Europe",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 4 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Mateusz M. Mierzejewski, Maria Urbaniec, Justyna Tomala, Dawid Janicki</p>"
+        },
+        {
+          "title": "A World Trade Model with mobile labor: Preparing for future global migration",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600192X?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X2600192X",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 4 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Faye Duchin, Stephen H. Levine</p>"
         },
         {
           "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990-2023)",
