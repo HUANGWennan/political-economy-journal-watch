@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-05T16:24:21.821906Z",
+  "generated_utc": "2026-12-06T16:24:45.992594Z",
   "total_historical_articles": 521,
-  "new_this_run": 2,
+  "new_this_run": 0,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
@@ -11,7 +11,7 @@
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 2
+    "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
     {
@@ -52,7 +52,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 2
+      "new": 0
     }
   ],
   "recent_window_days": 45,
