@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-06T16:24:45.992594+00:00",
+  "generated_utc": "2026-12-07T20:48:29.998485+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-09-23T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -49,12 +49,6 @@
           "link": "https://academic.oup.com/cje/article/50/5/929/8790357?rss=1",
           "doi": "10.1093/cje/beag027",
           "feed_date": "2026-09-11T00:00:00Z"
-        },
-        {
-          "title": "Fiscal framework, public investment and regional regeneration: Policy responses to spatial and distributional inequality in the UK",
-          "link": "https://academic.oup.com/cje/article/50/5/905/8787800?rss=1",
-          "doi": "10.1093/cje/beag024",
-          "feed_date": "2026-09-08T00:00:00Z"
         }
       ],
       "filtered_or_capped": false,
@@ -63,7 +57,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -74,7 +68,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-11-26T08:07:50Z",
       "possibly_stale": false,
       "total_feed_items": 27,
@@ -134,7 +128,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-12-01T11:46:24Z",
       "possibly_stale": false,
       "total_feed_items": 18,
@@ -240,12 +234,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2730245?af=R",
           "doi": "10.1080/08911916.2026.2730245",
           "feed_date": "2026-09-15T07:37:07Z"
-        },
-        {
-          "title": "Democratizing Finance: A Proposal for Community-Driven Microbanks to Address Local Needs",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2727348?af=R",
-          "doi": "10.1080/08911916.2026.2727348",
-          "feed_date": "2026-09-08T07:51:40Z"
         }
       ],
       "filtered_or_capped": false,
@@ -254,7 +242,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -326,7 +314,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-11-30T07:42:21Z",
       "possibly_stale": false,
       "total_feed_items": 103,
@@ -534,12 +522,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2732057?af=R",
           "doi": "10.1080/13563467.2026.2732057",
           "feed_date": "2026-09-14T04:44:27Z"
-        },
-        {
-          "title": "Steel deals: subsidies, neo-corporatism, and industrial decarbonisation in the Netherlands",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2729493?af=R",
-          "doi": "10.1080/13563467.2026.2729493",
-          "feed_date": "2026-09-08T06:01:36Z"
         }
       ],
       "filtered_or_capped": false,
@@ -548,7 +530,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": "2026-12-01T10:35:32Z",
       "possibly_stale": false,
       "total_feed_items": 156,
@@ -800,7 +782,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-06T16:24:45.992594+00:00",
+      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 48,
