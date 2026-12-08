@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-07T20:48:29.998485+00:00",
+  "generated_utc": "2026-12-08T19:33:31.051310+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,14 +287,23 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 27,
-      "latest_feed_date": "2026-11-26T08:07:50Z",
+      "items_count": 28,
+      "latest_feed_date": "2026-12-03T07:20:18Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Comparison of sectoral structures between China and Japan: a network perspective",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2755590?af=R",
+          "identifier": "doi:10.1080/09535314.2026.2755590",
+          "doi": "10.1080/09535314.2026.2755590",
+          "feed_date": "2026-12-03T07:20:18Z",
+          "raw_date": "2026-12-03T07:20:18Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Comparing multi-regional input–output databases from multiple perspectives: an extended Jensen-Shannon divergence decomposition approach",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2758690?af=R",
@@ -543,14 +552,23 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 18,
-      "latest_feed_date": "2026-12-01T11:46:24Z",
+      "items_count": 19,
+      "latest_feed_date": "2026-12-06T08:08:16Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Remembering Robert Blecker, 1956-2026",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2771399?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2771399",
+          "doi": "10.1080/08911916.2026.2771399",
+          "feed_date": "2026-12-06T08:08:16Z",
+          "raw_date": "2026-12-06T08:08:16Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Systemic Socialism and Iterative Planning: New Approaches to Incentives and the Central–Decentral Interface",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2760261?af=R",
@@ -718,7 +736,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1289,7 +1307,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2229,14 +2247,23 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 156,
-      "latest_feed_date": "2026-12-01T10:35:32Z",
+      "items_count": 157,
+      "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "A Progressive Macroeconomic Policy Framework",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764758?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2764758",
+          "doi": "10.1080/09538259.2026.2764758",
+          "feed_date": "2026-12-08T10:06:48Z",
+          "raw_date": "2026-12-08T10:06:48Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "How the ‘Culture Wars’ Thwart Shared Prosperity in the US Economy",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2762126?af=R",
@@ -3646,11 +3673,11 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-07T20:48:29.998485+00:00",
+      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 48,
+      "items_count": 51,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
@@ -3716,6 +3743,24 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
+        },
+        {
+          "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Irene Brunetti, Chiara Mussida</p>"
+        },
+        {
+          "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 7 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Zaikun Hou, Huan Chen, Donghyun Kim, Yanni Yu</p>"
         },
         {
           "title": "AI for All or AI for the Few? Firm Size and the Unequal Diffusion of Artificial Intelligence in Europe",
@@ -4067,6 +4112,15 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): Marco Amendola, Francesco Ruggeri</p>"
+        },
+        {
+          "title": "Editorial Board",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002018?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002018",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): </p>"
         },
         {
           "title": "Divergence: Unconditional, Conditional and in OECD",

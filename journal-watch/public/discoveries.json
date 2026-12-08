@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-07T20:48:29.998485Z",
-  "total_historical_articles": 521,
-  "new_this_run": 0,
+  "generated_utc": "2026-12-08T19:33:31.051310Z",
+  "total_historical_articles": 526,
+  "new_this_run": 5,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 0,
-    "International Journal of Political Economy": 0,
+    "Economic Systems Research": 1,
+    "International Journal of Political Economy": 1,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
-    "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 0
+    "Review of Political Economy": 1,
+    "Structural Change and Economic Dynamics": 2
   },
   "feeds": [
     {
@@ -27,12 +27,12 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Review of Applied Economics",
@@ -47,16 +47,61 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 0
+      "new": 2
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "faf1ca0fb7ba5952af0242f9",
+      "journal": "Economic Systems Research",
+      "title": "Comparison of sectoral structures between China and Japan: a network perspective",
+      "doi": "10.1080/09535314.2026.2755590",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2755590?af=R",
+      "feed_date": "2026-12-03T07:20:18Z",
+      "first_seen_utc": "2026-12-08T19:33:31.051310Z"
+    },
+    {
+      "id": "e5e1dfa9d8f44272076bad34",
+      "journal": "International Journal of Political Economy",
+      "title": "Remembering Robert Blecker, 1956-2026",
+      "doi": "10.1080/08911916.2026.2771399",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2771399?af=R",
+      "feed_date": "2026-12-06T08:08:16Z",
+      "first_seen_utc": "2026-12-08T19:33:31.051310Z"
+    },
+    {
+      "id": "2c4f23fa2637ade535d6e58e",
+      "journal": "Review of Political Economy",
+      "title": "A Progressive Macroeconomic Policy Framework",
+      "doi": "10.1080/09538259.2026.2764758",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764758?af=R",
+      "feed_date": "2026-12-08T10:06:48Z",
+      "first_seen_utc": "2026-12-08T19:33:31.051310Z"
+    },
+    {
+      "id": "34c9096294c0aea9baf6f072",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-08T19:33:31.051310Z"
+    },
+    {
+      "id": "30d491a6dbd32105d983f6a2",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-08T19:33:31.051310Z"
+    },
     {
       "id": "1b4b90018d7af3708642c788",
       "journal": "Structural Change and Economic Dynamics",
@@ -4733,7 +4778,7 @@
       "journal": "Structural Change and Economic Dynamics",
       "title": "Editorial Board",
       "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001530?dgcid=rss_sd_all",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002018?dgcid=rss_sd_all",
       "feed_date": null,
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
