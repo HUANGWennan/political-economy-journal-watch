@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-08T19:33:31.051310+00:00",
+  "generated_utc": "2026-12-09T22:29:35.373558+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": "2026-09-23T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -57,7 +57,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -68,7 +68,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": "2026-12-03T07:20:18Z",
       "possibly_stale": false,
       "total_feed_items": 28,
@@ -134,11 +134,23 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
-      "latest_feed_date": "2026-12-06T08:08:16Z",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "latest_feed_date": "2026-12-09T08:17:26Z",
       "possibly_stale": false,
-      "total_feed_items": 19,
+      "total_feed_items": 21,
       "items": [
+        {
+          "title": "The Rational Kernel in the Protectionist Shell? The Political Economy of Trump’s Tariffs",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770196?af=R",
+          "doi": "10.1080/08911916.2026.2770196",
+          "feed_date": "2026-12-09T08:17:26Z"
+        },
+        {
+          "title": "Trump’s Tariffs: All in All, Just Another Brick in Mexico’s Wall?",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770192?af=R",
+          "doi": "10.1080/08911916.2026.2770192",
+          "feed_date": "2026-12-08T05:55:35Z"
+        },
         {
           "title": "Remembering Robert Blecker, 1956-2026",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2771399?af=R",
@@ -254,7 +266,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -326,11 +338,23 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
-      "latest_feed_date": "2026-11-30T07:42:21Z",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
-      "total_feed_items": 103,
+      "total_feed_items": 105,
       "items": [
+        {
+          "title": "Competitive economic statecraft and the peril of Southeast Asia’s clean energy transition: institutions, convergence, and context",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768877?af=R",
+          "doi": "10.1080/13563467.2026.2768877",
+          "feed_date": "2026-12-09T03:41:40Z"
+        },
+        {
+          "title": "Deglobalising Russia: political-economic transformation after February 2022",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768881?af=R",
+          "doi": "10.1080/13563467.2026.2768881",
+          "feed_date": "2026-12-09T03:00:35Z"
+        },
         {
           "title": "Death by a thousand cuts? The simultaneous resilience and weakening of neoliberalism as a governing paradigm in Australia",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2769494?af=R",
@@ -542,16 +566,22 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
-      "total_feed_items": 157,
+      "total_feed_items": 158,
       "items": [
         {
           "title": "A Progressive Macroeconomic Policy Framework",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764758?af=R",
           "doi": "10.1080/09538259.2026.2764758",
           "feed_date": "2026-12-08T10:06:48Z"
+        },
+        {
+          "title": "Adam Smith’s Thought Concerning Socioeconomic Formations: An Unnoticed Discontinuity",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2761013?af=R",
+          "doi": "10.1080/09538259.2026.2761013",
+          "feed_date": "2026-12-08T04:41:26Z"
         },
         {
           "title": "How the ‘Culture Wars’ Thwart Shared Prosperity in the US Economy",
@@ -780,12 +810,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2706002?af=R",
           "doi": "10.1080/09538259.2026.2706002",
           "feed_date": "2026-10-01T03:44:08Z"
-        },
-        {
-          "title": "Capitalism and Ecological Limits in History and Theory: A Review of Recent Literature",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2737841?af=R",
-          "doi": "10.1080/09538259.2026.2737841",
-          "feed_date": "2026-09-29T08:34:41Z"
         }
       ],
       "filtered_or_capped": true,
@@ -794,10 +818,10 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 51,
+      "total_feed_items": 53,
       "items": [
         {
           "title": "The diffusion of augmentative digital technologies and firm innovation mode: <em>Employee level evidence from Danish regions</em>",
@@ -842,8 +866,20 @@
           "feed_date": null
         },
         {
+          "title": "AI Technology Application and Employee Compensation: Evidence from China",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
           "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1024,18 +1060,6 @@
         {
           "title": "Interregional trade, structural changes and regional inequality",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001657?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "The network origins of China’s economic fluctuations: Firm-level evidence",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001621?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "The impact of digital economy on trade cost distortions: Evidence from China",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600161X?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-08T19:33:31.051310Z",
-  "total_historical_articles": 526,
-  "new_this_run": 5,
+  "generated_utc": "2026-12-09T22:29:35.373558Z",
+  "total_historical_articles": 533,
+  "new_this_run": 7,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 1,
-    "International Journal of Political Economy": 1,
+    "Economic Systems Research": 0,
+    "International Journal of Political Economy": 2,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 0,
+    "New Political Economy": 2,
     "Review of Political Economy": 1,
     "Structural Change and Economic Dynamics": 2
   },
@@ -27,12 +27,12 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 2
     },
     {
       "journal": "International Review of Applied Economics",
@@ -42,7 +42,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 2
     },
     {
       "journal": "Review of Political Economy",
@@ -57,6 +57,69 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "4fb49560747e46e87f69bc8a",
+      "journal": "International Journal of Political Economy",
+      "title": "The Rational Kernel in the Protectionist Shell? The Political Economy of Trump’s Tariffs",
+      "doi": "10.1080/08911916.2026.2770196",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770196?af=R",
+      "feed_date": "2026-12-09T08:17:26Z",
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "b59611c22c7e7a13e0b400ac",
+      "journal": "International Journal of Political Economy",
+      "title": "Trump’s Tariffs: All in All, Just Another Brick in Mexico’s Wall?",
+      "doi": "10.1080/08911916.2026.2770192",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770192?af=R",
+      "feed_date": "2026-12-08T05:55:35Z",
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "0fa763d83979d44e5e304781",
+      "journal": "New Political Economy",
+      "title": "Competitive economic statecraft and the peril of Southeast Asia’s clean energy transition: institutions, convergence, and context",
+      "doi": "10.1080/13563467.2026.2768877",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768877?af=R",
+      "feed_date": "2026-12-09T03:41:40Z",
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "612c9a99dc81a9f1b269a69e",
+      "journal": "New Political Economy",
+      "title": "Deglobalising Russia: political-economic transformation after February 2022",
+      "doi": "10.1080/13563467.2026.2768881",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768881?af=R",
+      "feed_date": "2026-12-09T03:00:35Z",
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "7013dc60546de0be8b32e576",
+      "journal": "Review of Political Economy",
+      "title": "Adam Smith’s Thought Concerning Socioeconomic Formations: An Unnoticed Discontinuity",
+      "doi": "10.1080/09538259.2026.2761013",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2761013?af=R",
+      "feed_date": "2026-12-08T04:41:26Z",
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "62d868529dad09bbafd4187a",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "AI Technology Application and Employee Compensation: Evidence from China",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
+    {
+      "id": "a42677f034742f8256ff75b2",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-09T22:29:35.373558Z"
+    },
     {
       "id": "faf1ca0fb7ba5952af0242f9",
       "journal": "Economic Systems Research",

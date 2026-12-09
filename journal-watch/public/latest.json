@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-08T19:33:31.051310+00:00",
+  "generated_utc": "2026-12-09T22:29:35.373558+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -552,14 +552,32 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 19,
-      "latest_feed_date": "2026-12-06T08:08:16Z",
+      "items_count": 21,
+      "latest_feed_date": "2026-12-09T08:17:26Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "The Rational Kernel in the Protectionist Shell? The Political Economy of Trump’s Tariffs",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770196?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2770196",
+          "doi": "10.1080/08911916.2026.2770196",
+          "feed_date": "2026-12-09T08:17:26Z",
+          "raw_date": "2026-12-09T08:17:26Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Trump’s Tariffs: All in All, Just Another Brick in Mexico’s Wall?",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770192?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2770192",
+          "doi": "10.1080/08911916.2026.2770192",
+          "feed_date": "2026-12-08T05:55:35Z",
+          "raw_date": "2026-12-08T05:55:35Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Remembering Robert Blecker, 1956-2026",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2771399?af=R",
@@ -736,7 +754,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1307,14 +1325,32 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 103,
-      "latest_feed_date": "2026-11-30T07:42:21Z",
+      "items_count": 105,
+      "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Competitive economic statecraft and the peril of Southeast Asia’s clean energy transition: institutions, convergence, and context",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768877?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2768877",
+          "doi": "10.1080/13563467.2026.2768877",
+          "feed_date": "2026-12-09T03:41:40Z",
+          "raw_date": "2026-12-09T03:41:40Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Deglobalising Russia: political-economic transformation after February 2022",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768881?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2768881",
+          "doi": "10.1080/13563467.2026.2768881",
+          "feed_date": "2026-12-09T03:00:35Z",
+          "raw_date": "2026-12-09T03:00:35Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Death by a thousand cuts? The simultaneous resilience and weakening of neoliberalism as a governing paradigm in Australia",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2769494?af=R",
@@ -2247,11 +2283,11 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 157,
+      "items_count": 158,
       "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
       "items": [
@@ -2262,6 +2298,15 @@
           "doi": "10.1080/09538259.2026.2764758",
           "feed_date": "2026-12-08T10:06:48Z",
           "raw_date": "2026-12-08T10:06:48Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Adam Smith’s Thought Concerning Socioeconomic Formations: An Unnoticed Discontinuity",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2761013?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2761013",
+          "doi": "10.1080/09538259.2026.2761013",
+          "feed_date": "2026-12-08T04:41:26Z",
+          "raw_date": "2026-12-08T04:41:26Z",
           "summary_excerpt": ". <br/>"
         },
         {
@@ -3673,11 +3718,11 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-08T19:33:31.051310+00:00",
+      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 51,
+      "items_count": 53,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
@@ -3745,6 +3790,15 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
+          "title": "AI Technology Application and Employee Compensation: Evidence from China",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Tianjian Huang, Liang Wang, Haoquan Huang</p>"
+        },
+        {
           "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146",
@@ -3752,6 +3806,15 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Irene Brunetti, Chiara Mussida</p>"
+        },
+        {
+          "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Hamid Raza, Malcolm Sawyer, Jalal Qanas, Jawad Khawaja</p>"
         },
         {
           "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
