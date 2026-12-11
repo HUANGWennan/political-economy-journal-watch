@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-09T22:29:35.373558+00:00",
+  "generated_utc": "2026-12-11T00:14:45.410079+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,46 +9,64 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
-      "latest_feed_date": "2026-09-23T00:00:00Z",
-      "possibly_stale": true,
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "latest_feed_date": "2026-11-30T00:00:00Z",
+      "possibly_stale": false,
       "total_feed_items": 10,
       "items": [
         {
-          "title": "Keynesianism without Keynes: French post-World War II reconstruction (1945–1958)",
-          "link": "https://academic.oup.com/cje/article/50/5/887/8832294?rss=1",
-          "doi": "10.1093/cje/beag030",
-          "feed_date": "2026-09-23T00:00:00Z"
+          "title": "List of Referees",
+          "link": "https://academic.oup.com/cje/article/50/6/1249/9163623?rss=1",
+          "doi": "10.1093/cje/beag043",
+          "feed_date": "2026-11-30T00:00:00Z"
         },
         {
-          "title": "Macroeconomics, distribution and the ‘economics of enough’",
-          "link": "https://academic.oup.com/cje/article/50/5/811/8826466?rss=1",
-          "doi": "10.1093/cje/beag031",
-          "feed_date": "2026-09-22T00:00:00Z"
+          "title": "Economics, class, and narrative: The unacknowledged success of negative income tax experiments",
+          "link": "https://academic.oup.com/cje/article/50/6/1217/9121872?rss=1",
+          "doi": "10.1093/cje/beag041",
+          "feed_date": "2026-11-25T00:00:00Z"
         },
         {
-          "title": "The economics of enough",
-          "link": "https://academic.oup.com/cje/article/50/5/1021/8816864?rss=1",
-          "doi": "10.1093/cje/beag029",
-          "feed_date": "2026-09-18T00:00:00Z"
+          "title": "Varieties of imperialism: Comparing colonial capitalist development in Puerto Rico and Taiwan",
+          "link": "https://academic.oup.com/cje/article/50/6/1175/9027152?rss=1",
+          "doi": "10.1093/cje/beag039",
+          "feed_date": "2026-11-10T00:00:00Z"
         },
         {
-          "title": "Climate transition, risk, and industrial policy: Some post-Keynesian insights for policy makers",
-          "link": "https://academic.oup.com/cje/article/50/5/981/8796073?rss=1",
-          "doi": "10.1093/cje/beag026",
-          "feed_date": "2026-09-15T00:00:00Z"
+          "title": "Does performance-based public funding pay off? The UK’s Research Excellence Framework and research productivity in economics and business",
+          "link": "https://academic.oup.com/cje/article/50/6/1147/9015738?rss=1",
+          "doi": "10.1093/cje/beag038",
+          "feed_date": "2026-11-06T00:00:00Z"
         },
         {
-          "title": "The General Theory as a macroeconomics of distribution, the rival GDP standard and the political economy of the past 100 years",
-          "link": "https://academic.oup.com/cje/article/50/5/859/8795406?rss=1",
-          "doi": "10.1093/cje/beag028",
-          "feed_date": "2026-09-15T00:00:00Z"
+          "title": "Profit upon alienation: Are there two sources of profit?",
+          "link": "https://academic.oup.com/cje/article/50/6/1131/9006293?rss=1",
+          "doi": "10.1093/cje/beag037",
+          "feed_date": "2026-11-02T00:00:00Z"
         },
         {
-          "title": "Beyond neutrality: Uncovering the sectoral and distributional consequences of monetary policy in Nordic countries",
-          "link": "https://academic.oup.com/cje/article/50/5/929/8790357?rss=1",
-          "doi": "10.1093/cje/beag027",
-          "feed_date": "2026-09-11T00:00:00Z"
+          "title": "Lesser leviathans: Beyond Elinor Ostrom’s concept of local tyranny",
+          "link": "https://academic.oup.com/cje/article/50/6/1115/9005308?rss=1",
+          "doi": "10.1093/cje/beag036",
+          "feed_date": "2026-10-30T00:00:00Z"
+        },
+        {
+          "title": "An oil major, a hedge fund and the climate crisis",
+          "link": "https://academic.oup.com/cje/article/50/6/1037/9003625?rss=1",
+          "doi": "10.1093/cje/beag035",
+          "feed_date": "2026-10-28T00:00:00Z"
+        },
+        {
+          "title": "The fantasies of economics",
+          "link": "https://academic.oup.com/cje/article/50/6/1073/9002028?rss=1",
+          "doi": "10.1093/cje/beag034",
+          "feed_date": "2026-10-26T00:00:00Z"
+        },
+        {
+          "title": "Action theory and economic analysis in Scholastic and Austrian thought",
+          "link": "https://academic.oup.com/cje/article/50/6/1099/9002027?rss=1",
+          "doi": "10.1093/cje/beag033",
+          "feed_date": "2026-10-26T00:00:00Z"
         }
       ],
       "filtered_or_capped": false,
@@ -57,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -68,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-12-03T07:20:18Z",
       "possibly_stale": false,
       "total_feed_items": 28,
@@ -134,7 +152,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-12-09T08:17:26Z",
       "possibly_stale": false,
       "total_feed_items": 21,
@@ -266,68 +284,68 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
       "items": [
         {
           "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
           "doi": "10.1080/02692171.2026.2763418",
           "feed_date": "2026-11-20T02:09:11Z"
         },
         {
           "title": "How large is the provincial transfer multiplier for consumption: evidence from Canada",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
           "doi": "10.1080/02692171.2026.2756933",
           "feed_date": "2026-11-02T01:57:31Z"
         },
         {
           "title": "Employee ownership and profit sharing: challenging management and business school models",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
           "doi": "10.1080/02692171.2026.2743261",
           "feed_date": "2026-10-23T08:24:31Z"
         },
         {
           "title": "Political instability, climate stress, and migration flows in the Mediterranean: empirical evidence from panel data (2010–2025)",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
           "doi": "10.1080/02692171.2026.2752885",
           "feed_date": "2026-10-21T04:53:37Z"
         },
         {
           "title": "Explaining differential employee responses to employee ownership: the role of attribution and personality traits",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
           "doi": "10.1080/02692171.2026.2749848",
           "feed_date": "2026-10-19T02:19:09Z"
         },
         {
           "title": "Income inequality in the ASEAN region: the role of human capital, unemployment, and government expenditure",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
           "doi": "10.1080/02692171.2026.2749849",
           "feed_date": "2026-10-16T10:41:36Z"
         },
         {
           "title": "US ESOPs, worker cooperatives, and employee outcomes through an intersectional lens: a scoping review",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
           "doi": "10.1080/02692171.2026.2743857",
           "feed_date": "2026-10-13T04:28:36Z"
         },
         {
           "title": "A framework for testing the macroeconomic architecture of cooperativism",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
           "doi": "10.1080/02692171.2026.2737110",
           "feed_date": "2026-10-08T01:38:18Z"
         },
         {
           "title": "From independence to interdependence, from redistribution to institutional transformation: comparing Piketty’s solution and cooperativism to the r > g problem",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
           "doi": "10.1080/02692171.2026.2742909",
           "feed_date": "2026-10-05T08:50:53Z"
         },
         {
           "title": "The promised LAND or a mirage? The puzzling divergence of the euro AREA’S periphery",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
+          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
           "doi": "10.1080/02692171.2026.2737108",
           "feed_date": "2026-09-25T05:02:24Z"
         }
@@ -338,7 +356,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
       "total_feed_items": 105,
@@ -566,7 +584,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
       "total_feed_items": 158,
@@ -818,11 +836,23 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-09T22:29:35.373558+00:00",
+      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 53,
+      "total_feed_items": 54,
       "items": [
+        {
+          "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990–2023)",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "AI for all or AI for the few? Firm size and the unequal diffusion of artificial intelligence in Europe",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "The diffusion of augmentative digital technologies and firm innovation mode: <em>Employee level evidence from Danish regions</em>",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001906?dgcid=rss_sd_all",
@@ -866,6 +896,12 @@
           "feed_date": null
         },
         {
+          "title": "Competition and the self-organization of profit rates",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
           "title": "AI Technology Application and Employee Compensation: Evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
           "doi": null,
@@ -890,20 +926,8 @@
           "feed_date": null
         },
         {
-          "title": "AI for All or AI for the Few? Firm Size and the Unequal Diffusion of Artificial Intelligence in Europe",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
           "title": "A World Trade Model with mobile labor: Preparing for future global migration",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600192X?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990-2023)",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1054,12 +1078,6 @@
         {
           "title": "Open-sourcing, labor productivity, and the moderating role of R&D",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001669?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Interregional trade, structural changes and regional inequality",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001657?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

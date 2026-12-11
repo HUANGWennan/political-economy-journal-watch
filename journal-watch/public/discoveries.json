@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-09T22:29:35.373558Z",
-  "total_historical_articles": 533,
-  "new_this_run": 7,
+  "generated_utc": "2026-12-11T00:14:45.410079Z",
+  "total_historical_articles": 544,
+  "new_this_run": 11,
   "new_by_journal": {
-    "Cambridge Journal of Economics": 0,
+    "Cambridge Journal of Economics": 10,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
-    "International Journal of Political Economy": 2,
+    "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 2,
-    "Review of Political Economy": 1,
-    "Structural Change and Economic Dynamics": 2
+    "New Political Economy": 0,
+    "Review of Political Economy": 0,
+    "Structural Change and Economic Dynamics": 1
   },
   "feeds": [
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "new": 0
+      "new": 10
     },
     {
       "journal": "Contributions to Political Economy",
@@ -32,7 +32,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 2
+      "new": 0
     },
     {
       "journal": "International Review of Applied Economics",
@@ -42,21 +42,120 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 2
+      "new": 0
     },
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 2
+      "new": 1
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "8c44358c931f80902724c1ae",
+      "journal": "Cambridge Journal of Economics",
+      "title": "List of Referees",
+      "doi": "10.1093/cje/beag043",
+      "link": "https://academic.oup.com/cje/article/50/6/1249/9163623?rss=1",
+      "feed_date": "2026-11-30T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "66f0c32c8e37f16a7fcfbb80",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Economics, class, and narrative: The unacknowledged success of negative income tax experiments",
+      "doi": "10.1093/cje/beag041",
+      "link": "https://academic.oup.com/cje/article/50/6/1217/9121872?rss=1",
+      "feed_date": "2026-11-25T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "327a9faf6e6cbf720a6ce7a2",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Varieties of imperialism: Comparing colonial capitalist development in Puerto Rico and Taiwan",
+      "doi": "10.1093/cje/beag039",
+      "link": "https://academic.oup.com/cje/article/50/6/1175/9027152?rss=1",
+      "feed_date": "2026-11-10T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "d3a3e70b642a9b3cd2117be7",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Does performance-based public funding pay off? The UK’s Research Excellence Framework and research productivity in economics and business",
+      "doi": "10.1093/cje/beag038",
+      "link": "https://academic.oup.com/cje/article/50/6/1147/9015738?rss=1",
+      "feed_date": "2026-11-06T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "651bb27f7b40832269f7f01e",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Profit upon alienation: Are there two sources of profit?",
+      "doi": "10.1093/cje/beag037",
+      "link": "https://academic.oup.com/cje/article/50/6/1131/9006293?rss=1",
+      "feed_date": "2026-11-02T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "2d447878df88aaca755c37e4",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Lesser leviathans: Beyond Elinor Ostrom’s concept of local tyranny",
+      "doi": "10.1093/cje/beag036",
+      "link": "https://academic.oup.com/cje/article/50/6/1115/9005308?rss=1",
+      "feed_date": "2026-10-30T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "e41c344fa66c88486e22aa4b",
+      "journal": "Cambridge Journal of Economics",
+      "title": "An oil major, a hedge fund and the climate crisis",
+      "doi": "10.1093/cje/beag035",
+      "link": "https://academic.oup.com/cje/article/50/6/1037/9003625?rss=1",
+      "feed_date": "2026-10-28T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "bded4e370557bc2847b06835",
+      "journal": "Cambridge Journal of Economics",
+      "title": "The fantasies of economics",
+      "doi": "10.1093/cje/beag034",
+      "link": "https://academic.oup.com/cje/article/50/6/1073/9002028?rss=1",
+      "feed_date": "2026-10-26T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "44dbd0db15b059f481c081ce",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Action theory and economic analysis in Scholastic and Austrian thought",
+      "doi": "10.1093/cje/beag033",
+      "link": "https://academic.oup.com/cje/article/50/6/1099/9002027?rss=1",
+      "feed_date": "2026-10-26T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "30700393df760bc8a26a8050",
+      "journal": "Cambridge Journal of Economics",
+      "title": "Growth is wage-led in the long run",
+      "doi": "10.1093/cje/beag023",
+      "link": "https://academic.oup.com/cje/article/50/6/1195/8787291?rss=1",
+      "feed_date": "2026-09-07T00:00:00Z",
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
+    {
+      "id": "93510613bc80feea936cd43c",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Competition and the self-organization of profit rates",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-11T00:14:45.410079Z"
+    },
     {
       "id": "4fb49560747e46e87f69bc8a",
       "journal": "International Journal of Political Economy",
@@ -168,7 +267,7 @@
     {
       "id": "1b4b90018d7af3708642c788",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "AI for All or AI for the Few? Firm Size and the Unequal Diffusion of Artificial Intelligence in Europe",
+      "title": "AI for all or AI for the few? Firm size and the unequal diffusion of artificial intelligence in Europe",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002080?dgcid=rss_sd_all",
       "feed_date": null,
@@ -186,7 +285,7 @@
     {
       "id": "1041ec48d6bc9885029e7e0f",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990-2023)",
+      "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990–2023)",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
       "feed_date": null,
@@ -296,7 +395,7 @@
       "journal": "International Review of Applied Economics",
       "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
       "doi": "10.1080/02692171.2026.2763418",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
       "feed_date": "2026-11-20T02:09:11Z",
       "first_seen_utc": "2026-11-24T18:54:54.893031Z"
     },
@@ -1367,7 +1466,7 @@
       "journal": "International Review of Applied Economics",
       "title": "How large is the provincial transfer multiplier for consumption: evidence from Canada",
       "doi": "10.1080/02692171.2026.2756933",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
       "feed_date": "2026-11-02T01:57:31Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1376,7 +1475,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Employee ownership and profit sharing: challenging management and business school models",
       "doi": "10.1080/02692171.2026.2743261",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
       "feed_date": "2026-10-23T08:24:31Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1385,7 +1484,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Political instability, climate stress, and migration flows in the Mediterranean: empirical evidence from panel data (2010–2025)",
       "doi": "10.1080/02692171.2026.2752885",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
       "feed_date": "2026-10-21T04:53:37Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1394,7 +1493,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Explaining differential employee responses to employee ownership: the role of attribution and personality traits",
       "doi": "10.1080/02692171.2026.2749848",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
       "feed_date": "2026-10-19T02:19:09Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1403,7 +1502,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Income inequality in the ASEAN region: the role of human capital, unemployment, and government expenditure",
       "doi": "10.1080/02692171.2026.2749849",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
       "feed_date": "2026-10-16T10:41:36Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1412,7 +1511,7 @@
       "journal": "International Review of Applied Economics",
       "title": "US ESOPs, worker cooperatives, and employee outcomes through an intersectional lens: a scoping review",
       "doi": "10.1080/02692171.2026.2743857",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
       "feed_date": "2026-10-13T04:28:36Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1421,7 +1520,7 @@
       "journal": "International Review of Applied Economics",
       "title": "A framework for testing the macroeconomic architecture of cooperativism",
       "doi": "10.1080/02692171.2026.2737110",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
       "feed_date": "2026-10-08T01:38:18Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1430,7 +1529,7 @@
       "journal": "International Review of Applied Economics",
       "title": "From independence to interdependence, from redistribution to institutional transformation: comparing Piketty’s solution and cooperativism to the r > g problem",
       "doi": "10.1080/02692171.2026.2742909",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
       "feed_date": "2026-10-05T08:50:53Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1439,7 +1538,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The promised LAND or a mirage? The puzzling divergence of the euro AREA’S periphery",
       "doi": "10.1080/02692171.2026.2737108",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
       "feed_date": "2026-09-25T05:02:24Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1448,7 +1547,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Environmental impacts of trade and FDI: a scoping review",
       "doi": "10.1080/02692171.2026.2709363",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2709363?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2709363?af=R",
       "feed_date": "2026-09-02T09:59:48Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1457,7 +1556,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Fiscal imperialism through intangible asset transfer pricing: A monopsony power critique of the Transactional Net Margin Method",
       "doi": "10.1080/02692171.2026.2715380",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2715380?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2715380?af=R",
       "feed_date": "2026-08-11T04:02:46Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1466,7 +1565,7 @@
       "journal": "International Review of Applied Economics",
       "title": "From finance to empowerment and happiness: an analysis of women’s participation in self-help groups",
       "doi": "10.1080/02692171.2026.2709364",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2709364?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2709364?af=R",
       "feed_date": "2026-08-10T11:34:14Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1475,7 +1574,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Unequal dividends: exploring digital infrastructure’s role in income inequality across developing Asia",
       "doi": "10.1080/02692171.2026.2698610",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2698610?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2698610?af=R",
       "feed_date": "2026-07-06T04:37:00Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1484,7 +1583,7 @@
       "journal": "International Review of Applied Economics",
       "title": "A critical review of contemporary workplace challenges",
       "doi": "10.1080/02692171.2026.2695032",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2695032?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2695032?af=R",
       "feed_date": "2026-07-03T09:13:25Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1493,7 +1592,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Healthcare worker cooperatives: organizational variation and institutional constraints",
       "doi": "10.1080/02692171.2026.2662637",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2662637?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2662637?af=R",
       "feed_date": "2026-06-25T03:49:01Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1502,7 +1601,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Economic impacts of COVID-19 in China, Taiwan, and Japan",
       "doi": "10.1080/02692171.2026.2688795",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2688795?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2688795?af=R",
       "feed_date": "2026-06-18T03:36:57Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1511,7 +1610,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Exploring informal institutional contexts of employee ownership prevalence: a legitimacy–enablement framework of organizational forms",
       "doi": "10.1080/02692171.2026.2680311",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2680311?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2680311?af=R",
       "feed_date": "2026-06-02T06:41:22Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1520,7 +1619,7 @@
       "journal": "International Review of Applied Economics",
       "title": "ESG, firm quality and stock returns: the Asian evidence",
       "doi": "10.1080/02692171.2026.2672995",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2672995?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2672995?af=R",
       "feed_date": "2026-05-13T09:41:42Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1529,7 +1628,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Governance of social media: a social ownership approach",
       "doi": "10.1080/02692171.2026.2672999",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2672999?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2672999?af=R",
       "feed_date": "2026-05-12T05:05:35Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1538,7 +1637,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Workplace training and manufacturing wage growth: evidence from the Ethiopian industrial parks",
       "doi": "10.1080/02692171.2026.2662632",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2662632?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2662632?af=R",
       "feed_date": "2026-04-29T09:15:25Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1547,7 +1646,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Sustained exchange rate misalignments and long-run growth",
       "doi": "10.1080/02692171.2026.2666154",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2666154?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2666154?af=R",
       "feed_date": "2026-04-29T01:20:53Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1556,7 +1655,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Governance for whom? The heterogeneous effects of institutional reforms in shaping income inequality",
       "doi": "10.1080/02692171.2026.2658507",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2658507?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2658507?af=R",
       "feed_date": "2026-04-15T07:09:16Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1565,7 +1664,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Opportunities in employee ownership research",
       "doi": "10.1080/02692171.2026.2651865",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2651865?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2651865?af=R",
       "feed_date": "2026-04-06T06:43:47Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1574,7 +1673,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Post-Keynesian demand-following and Neoclassical supply-leading hypotheses in relation to financialisation on Microfinance Banks in Sub-Saharan Africa",
       "doi": "10.1080/02692171.2026.2652519",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2652519?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2652519?af=R",
       "feed_date": "2026-04-05T09:23:42Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1583,7 +1682,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Redistribution that backfires? profit-led demand and accumulation in Brazil (2000–2021)",
       "doi": "10.1080/02692171.2026.2648522",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2648522?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2648522?af=R",
       "feed_date": "2026-03-25T12:18:49Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1592,7 +1691,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Does climate stabilization mean the end of economic growth? A critical assessment of the degrowth hypothesis",
       "doi": "10.1080/02692171.2026.2633184",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2633184?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2633184?af=R",
       "feed_date": "2026-03-23T09:24:14Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1601,7 +1700,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Exploring the development and valuation of human capital using principles of learning management: lessons gained from employee ownership",
       "doi": "10.1080/02692171.2026.2649484",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2649484?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2649484?af=R",
       "feed_date": "2026-03-21T09:30:28Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1610,7 +1709,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Wage shares and demand regimes in Central America: an empirical analysis for Costa Rica, El Salvador, Honduras, Nicaragua, and Panama, 1970–2016",
       "doi": "10.1080/02692171.2026.2624625",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624625?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624625?af=R",
       "feed_date": "2026-03-17T12:23:04Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1619,7 +1718,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Circular and Bio Economy Barriers and Drivers in Worker Cooperatives",
       "doi": "10.1080/02692171.2026.2634171",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634171?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634171?af=R",
       "feed_date": "2026-03-08T06:37:07Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1628,7 +1727,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Impact of demographic characteristics on the perception of stewardship in employee-owned companies",
       "doi": "10.1080/02692171.2026.2636146",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2636146?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2636146?af=R",
       "feed_date": "2026-02-27T11:41:11Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1637,7 +1736,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Outsourcing and the globalization of exploitation: declining labor shares in manufacturing global value chains",
       "doi": "10.1080/02692171.2026.2634941",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634941?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634941?af=R",
       "feed_date": "2026-02-27T08:13:26Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1646,7 +1745,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Are employers’ responses to demand shocks hindered by labour laws? Plant-level evidence from India",
       "doi": "10.1080/02692171.2026.2634942",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634942?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634942?af=R",
       "feed_date": "2026-02-21T05:06:18Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1655,7 +1754,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Corporate Financial Literacy as an organizational capability in worker cooperatives: evidence from MONDRAGON",
       "doi": "10.1080/02692171.2026.2631783",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631783?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2631783?af=R",
       "feed_date": "2026-02-20T08:49:22Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1664,7 +1763,7 @@
       "journal": "International Review of Applied Economics",
       "title": "‘Mondragon making sense’ or how cooperative training programs can contribute to strengthening cooperative identity",
       "doi": "10.1080/02692171.2026.2634177",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634177?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634177?af=R",
       "feed_date": "2026-02-19T05:24:42Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1673,7 +1772,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Trust, voice, and ownership: why ESOP firms may be better positioned for AI adoption",
       "doi": "10.1080/02692171.2026.2631080",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631080?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2631080?af=R",
       "feed_date": "2026-02-16T09:03:45Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1682,7 +1781,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Employee ownership and employee attitudes: a study of participation in problem solving as a mediator with US-based 100% ESOP firms",
       "doi": "10.1080/02692171.2026.2629835",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2629835?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2629835?af=R",
       "feed_date": "2026-02-13T08:26:52Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1691,7 +1790,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Do group incentives enhance coworker helping? An experimental evaluation",
       "doi": "10.1080/02692171.2026.2624633",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624633?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624633?af=R",
       "feed_date": "2026-02-07T05:16:37Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1700,7 +1799,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The productivity effects of employee ownership, profit sharing and worker representation on boards",
       "doi": "10.1080/02692171.2026.2623156",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2623156?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2623156?af=R",
       "feed_date": "2026-02-06T10:29:13Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1709,7 +1808,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Employee ownership as an institutional problem of adoption, diffusion, and learning",
       "doi": "10.1080/02692171.2026.2624627",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624627?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624627?af=R",
       "feed_date": "2026-02-03T08:47:31Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1718,7 +1817,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Employment retention and recovery during the COVID-19 pandemic: insights from urban labour force panel data in India",
       "doi": "10.1080/02692171.2026.2624630",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624630?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624630?af=R",
       "feed_date": "2026-02-03T02:08:59Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1727,7 +1826,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The economics and finance of dividend-based labour remuneration and tradable shares in worker cooperatives",
       "doi": "10.1080/02692171.2026.2622370",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622370?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622370?af=R",
       "feed_date": "2026-02-02T01:19:30Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1736,7 +1835,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Employee profit-sharing in not-for-profits using the employee ownership trust to facilitate employees sharing part of not-for-profit organisations’ surpluses",
       "doi": "10.1080/02692171.2026.2622366",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622366?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622366?af=R",
       "feed_date": "2026-01-31T02:40:55Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1745,7 +1844,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Shared capitalism and internal control: a conceptual framework for understanding how employee ownership shapes control systems",
       "doi": "10.1080/02692171.2026.2622362",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622362?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622362?af=R",
       "feed_date": "2026-01-31T02:14:55Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1754,7 +1853,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The EO Mindset: a behavioural model for Employee ownership",
       "doi": "10.1080/02692171.2026.2619601",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619601?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2619601?af=R",
       "feed_date": "2026-01-30T04:18:11Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1763,7 +1862,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The social construction of talent in employee-owned organisations: evidence from the MONDRAGON cooperative group",
       "doi": "10.1080/02692171.2026.2619167",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619167?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2619167?af=R",
       "feed_date": "2026-01-22T01:06:37Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1772,7 +1871,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Beyond capitalism: cooperativism as a systemic alternative towards economic democracy",
       "doi": "10.1080/02692171.2025.2602519",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2602519?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2602519?af=R",
       "feed_date": "2025-12-24T09:03:56Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1781,7 +1880,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Gender inequality amidst economic growth: Empirical insights from India",
       "doi": "10.1080/02692171.2025.2606383",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2606383?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2606383?af=R",
       "feed_date": "2025-12-19T06:12:48Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1790,7 +1889,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Decency and employee ownership",
       "doi": "10.1080/02692171.2025.2590463",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590463?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590463?af=R",
       "feed_date": "2025-12-09T05:00:39Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1799,7 +1898,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Why ‘fair market valuations’ are inappropirate for employee-owned firms and partnerships",
       "doi": "10.1080/02692171.2025.2596104",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596104?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2596104?af=R",
       "feed_date": "2025-12-07T11:45:58Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1808,7 +1907,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Linking informal economy and economic complexity: an empirical approach in Sub-Saharan Africa",
       "doi": "10.1080/02692171.2025.2590461",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590461?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590461?af=R",
       "feed_date": "2025-12-07T11:37:27Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1817,7 +1916,7 @@
       "journal": "International Review of Applied Economics",
       "title": "An innovation-driven structural model of national economic growth: a longitudinal study using PLS-SEM on global data",
       "doi": "10.1080/02692171.2025.2590478",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590478?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590478?af=R",
       "feed_date": "2025-12-04T10:58:04Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1826,7 +1925,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Institutional change and the new mode of development: the Spanish case (1975–2023)",
       "doi": "10.1080/02692171.2025.2590466",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590466?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590466?af=R",
       "feed_date": "2025-12-02T10:48:16Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1835,7 +1934,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Investigating the impact of ownership dispersion on agency costs and economic performance in UK EOTs",
       "doi": "10.1080/02692171.2025.2596109",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596109?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2596109?af=R",
       "feed_date": "2025-11-30T03:16:02Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1844,7 +1943,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Dual impact of financialization on total factor productivity: empirical evidence from South Korean non-financial firms (1994–2022)",
       "doi": "10.1080/02692171.2025.2593895",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2593895?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2593895?af=R",
       "feed_date": "2025-11-26T03:20:54Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1853,7 +1952,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Energy poverty and premature deindustrialization: evidence from middle-income countries",
       "doi": "10.1080/02692171.2025.2582823",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2582823?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2582823?af=R",
       "feed_date": "2025-11-04T10:38:23Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1862,7 +1961,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Unraveling the relationship between entrepreneurial ecosystems and sustainable development: the mediating role of innovation in a macroeconomic panel data study",
       "doi": "10.1080/02692171.2025.2568372",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568372?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568372?af=R",
       "feed_date": "2025-10-23T02:14:37Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1871,7 +1970,7 @@
       "journal": "International Review of Applied Economics",
       "title": "VAT dependence, poverty and global export performance: an Optimal Taxation Theory approach in lower-middle-income economies",
       "doi": "10.1080/02692171.2025.2573370",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2573370?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2573370?af=R",
       "feed_date": "2025-10-14T05:15:13Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1880,7 +1979,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Individualism and financial inclusion for females",
       "doi": "10.1080/02692171.2025.2568374",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568374?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568374?af=R",
       "feed_date": "2025-10-09T09:26:33Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1889,7 +1988,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Gender Inequality as a predictor of Hunger: Evidence from a cross-country analysis",
       "doi": "10.1080/02692171.2025.2568371",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568371?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568371?af=R",
       "feed_date": "2025-10-06T10:56:58Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1898,7 +1997,7 @@
       "journal": "International Review of Applied Economics",
       "title": "The relationship between corporate performance and ESG disclosure and performance: evidence from G20 countries",
       "doi": "10.1080/02692171.2025.2531756",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2531756?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2531756?af=R",
       "feed_date": "2025-07-11T05:00:37Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
@@ -1907,7 +2006,7 @@
       "journal": "International Review of Applied Economics",
       "title": "Local fiscal fragility, state capacity, and mortality rates during the COVID-19 pandemic: evidence from Brazilian municipalities",
       "doi": "10.1080/02692171.2025.2531754",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2531754?af=R",
+      "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2531754?af=R",
       "feed_date": "2025-07-10T03:04:05Z",
       "first_seen_utc": "2026-11-10T01:32:37.095373Z"
     },
