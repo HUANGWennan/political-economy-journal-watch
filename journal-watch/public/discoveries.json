@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-12T00:33:26.376131Z",
-  "total_historical_articles": 547,
+  "generated_utc": "2026-12-12T23:08:22.360160Z",
+  "total_historical_articles": 550,
   "new_this_run": 3,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
-    "International Journal of Political Economy": 2,
+    "International Journal of Political Economy": 1,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 1
+    "Structural Change and Economic Dynamics": 2
   },
   "feeds": [
     {
@@ -32,7 +32,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 2
+      "new": 1
     },
     {
       "journal": "International Review of Applied Economics",
@@ -52,11 +52,38 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 1
+      "new": 2
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "d6b9fd4c132efac556a873e6",
+      "journal": "International Journal of Political Economy",
+      "title": "The Trump Tariffs: An Unpleasant Political Economy Rationale",
+      "doi": "10.1080/08911916.2026.2770191",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770191?af=R",
+      "feed_date": "2026-12-11T02:25:53Z",
+      "first_seen_utc": "2026-12-12T23:08:22.360160Z"
+    },
+    {
+      "id": "2594bc29f27fe9fd2ec95b27",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Kuznets at 70_Preface",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-12T23:08:22.360160Z"
+    },
+    {
+      "id": "7c22ab6f936f5d07d8b9c6fe",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-12T23:08:22.360160Z"
+    },
     {
       "id": "5d791f699ab0906e09ca9b0f",
       "journal": "International Journal of Political Economy",
@@ -285,7 +312,7 @@
     {
       "id": "30d491a6dbd32105d983f6a2",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
+      "title": "Health policy and structural consumption reallocation: evidence from China's healthy city pilot program",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
       "feed_date": null,

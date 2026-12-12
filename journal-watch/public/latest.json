@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-12T00:33:26.376131+00:00",
+  "generated_utc": "2026-12-12T23:08:22.360160+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -552,11 +552,11 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 23,
+      "items_count": 24,
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "items": [
@@ -567,6 +567,15 @@
           "doi": "10.1080/08911916.2026.2770190",
           "feed_date": "2026-12-11T08:01:01Z",
           "raw_date": "2026-12-11T08:01:01Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "The Trump Tariffs: An Unpleasant Political Economy Rationale",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770191?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2770191",
+          "doi": "10.1080/08911916.2026.2770191",
+          "feed_date": "2026-12-11T02:25:53Z",
+          "raw_date": "2026-12-11T02:25:53Z",
           "summary_excerpt": ". <br/>"
         },
         {
@@ -772,7 +781,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1343,7 +1352,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2301,7 +2310,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3736,14 +3745,32 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 55,
+      "items_count": 57,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "Health policy and structural consumption reallocation: evidence from China's healthy city pilot program",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Zaikun Hou, Huan Chen, Donghyun Kim, Yanni Yu</p>"
+        },
+        {
+          "title": "Competition and the self-organization of profit rates",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Ellis Scharfenaker, Gregor Semieniuk</p>"
+        },
         {
           "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
@@ -3844,6 +3871,24 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
+          "title": "Kuznets at 70_Preface",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Ravi R. Kanbur</p>"
+        },
+        {
+          "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Kiyoyasu Tanaka, Asami Takeda</p>"
+        },
+        {
           "title": "Dynamics of agricultural land-use: An evolutionary model of decline, inertia, and relaunch",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043",
@@ -3851,15 +3896,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Pedro Lopez-Merino, Paolo Zeppini, Nathalie Lazaric</p>"
-        },
-        {
-          "title": "Competition and the self-organization of profit rates",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 9 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Ellis Scharfenaker, Gregor Semieniuk</p>"
         },
         {
           "title": "AI Technology Application and Employee Compensation: Evidence from China",
@@ -3878,15 +3914,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Hamid Raza, Malcolm Sawyer, Jalal Qanas, Jawad Khawaja</p>"
-        },
-        {
-          "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 7 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Zaikun Hou, Huan Chen, Donghyun Kim, Yanni Yu</p>"
         },
         {
           "title": "A World Trade Model with mobile labor: Preparing for future global migration",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-12T00:33:26.376131+00:00",
+  "generated_utc": "2026-12-12T23:08:22.360160+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": false,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-12-03T07:20:18Z",
       "possibly_stale": false,
       "total_feed_items": 28,
@@ -152,16 +152,22 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
-      "total_feed_items": 23,
+      "total_feed_items": 24,
       "items": [
         {
           "title": "Mini-Symposium on the Trump Tariffs: An Introductory Note",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770190?af=R",
           "doi": "10.1080/08911916.2026.2770190",
           "feed_date": "2026-12-11T08:01:01Z"
+        },
+        {
+          "title": "The Trump Tariffs: An Unpleasant Political Economy Rationale",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770191?af=R",
+          "doi": "10.1080/08911916.2026.2770191",
+          "feed_date": "2026-12-11T02:25:53Z"
         },
         {
           "title": "A Revolution of Falling Expectations: The Macroeconomic Roots of Popular Discontent in the United States",
@@ -296,7 +302,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -368,7 +374,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
       "total_feed_items": 105,
@@ -596,7 +602,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
       "total_feed_items": 158,
@@ -848,11 +854,23 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
+      "checked_utc": "2026-12-12T23:08:22.360160+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 55,
+      "total_feed_items": 57,
       "items": [
+        {
+          "title": "Health policy and structural consumption reallocation: evidence from China's healthy city pilot program",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Competition and the self-organization of profit rates",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
@@ -920,14 +938,20 @@
           "feed_date": null
         },
         {
-          "title": "Dynamics of agricultural land-use: An evolutionary model of decline, inertia, and relaunch",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043?dgcid=rss_sd_all",
+          "title": "Kuznets at 70_Preface",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
         {
-          "title": "Competition and the self-organization of profit rates",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
+          "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Dynamics of agricultural land-use: An evolutionary model of decline, inertia, and relaunch",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -940,12 +964,6 @@
         {
           "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Health Policy and Structural Consumption Reallocation: Evidence from China's Healthy City Pilot Program",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002110?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1078,18 +1096,6 @@
         {
           "title": "Cross-border venture capital in the semiconductor industry: Knowledge spillover or capital deepening?",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001712?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Minimum wages in a high-inflation economy: The case of Türkiye",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001670?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Sustainability, institutions, and productivity: A cross-country quantile analysis of economic, environmental, social, and governance index and total factor productivity",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001633?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }
