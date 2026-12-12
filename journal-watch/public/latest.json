@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-11T00:14:45.410079+00:00",
+  "generated_utc": "2026-12-12T00:33:26.376131+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -552,14 +552,32 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 21,
-      "latest_feed_date": "2026-12-09T08:17:26Z",
+      "items_count": 23,
+      "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Mini-Symposium on the Trump Tariffs: An Introductory Note",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770190?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2770190",
+          "doi": "10.1080/08911916.2026.2770190",
+          "feed_date": "2026-12-11T08:01:01Z",
+          "raw_date": "2026-12-11T08:01:01Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "A Revolution of Falling Expectations: The Macroeconomic Roots of Popular Discontent in the United States",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2743780?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2743780",
+          "doi": "10.1080/08911916.2026.2743780",
+          "feed_date": "2026-12-10T08:29:53Z",
+          "raw_date": "2026-12-10T08:29:53Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "The Rational Kernel in the Protectionist Shell? The Political Economy of Trump’s Tariffs",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770196?af=R",
@@ -754,7 +772,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -764,7 +782,7 @@
       "items": [
         {
           "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
           "identifier": "doi:10.1080/02692171.2026.2763418",
           "doi": "10.1080/02692171.2026.2763418",
           "feed_date": "2026-11-20T02:09:11Z",
@@ -773,7 +791,7 @@
         },
         {
           "title": "How large is the provincial transfer multiplier for consumption: evidence from Canada",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
           "identifier": "doi:10.1080/02692171.2026.2756933",
           "doi": "10.1080/02692171.2026.2756933",
           "feed_date": "2026-11-02T01:57:31Z",
@@ -782,7 +800,7 @@
         },
         {
           "title": "Employee ownership and profit sharing: challenging management and business school models",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
           "identifier": "doi:10.1080/02692171.2026.2743261",
           "doi": "10.1080/02692171.2026.2743261",
           "feed_date": "2026-10-23T08:24:31Z",
@@ -791,7 +809,7 @@
         },
         {
           "title": "Political instability, climate stress, and migration flows in the Mediterranean: empirical evidence from panel data (2010–2025)",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2752885?af=R",
           "identifier": "doi:10.1080/02692171.2026.2752885",
           "doi": "10.1080/02692171.2026.2752885",
           "feed_date": "2026-10-21T04:53:37Z",
@@ -800,7 +818,7 @@
         },
         {
           "title": "Explaining differential employee responses to employee ownership: the role of attribution and personality traits",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749848?af=R",
           "identifier": "doi:10.1080/02692171.2026.2749848",
           "doi": "10.1080/02692171.2026.2749848",
           "feed_date": "2026-10-19T02:19:09Z",
@@ -809,7 +827,7 @@
         },
         {
           "title": "Income inequality in the ASEAN region: the role of human capital, unemployment, and government expenditure",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2749849?af=R",
           "identifier": "doi:10.1080/02692171.2026.2749849",
           "doi": "10.1080/02692171.2026.2749849",
           "feed_date": "2026-10-16T10:41:36Z",
@@ -818,7 +836,7 @@
         },
         {
           "title": "US ESOPs, worker cooperatives, and employee outcomes through an intersectional lens: a scoping review",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743857?af=R",
           "identifier": "doi:10.1080/02692171.2026.2743857",
           "doi": "10.1080/02692171.2026.2743857",
           "feed_date": "2026-10-13T04:28:36Z",
@@ -827,7 +845,7 @@
         },
         {
           "title": "A framework for testing the macroeconomic architecture of cooperativism",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737110?af=R",
           "identifier": "doi:10.1080/02692171.2026.2737110",
           "doi": "10.1080/02692171.2026.2737110",
           "feed_date": "2026-10-08T01:38:18Z",
@@ -836,7 +854,7 @@
         },
         {
           "title": "From independence to interdependence, from redistribution to institutional transformation: comparing Piketty’s solution and cooperativism to the r > g problem",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2742909?af=R",
           "identifier": "doi:10.1080/02692171.2026.2742909",
           "doi": "10.1080/02692171.2026.2742909",
           "feed_date": "2026-10-05T08:50:53Z",
@@ -845,7 +863,7 @@
         },
         {
           "title": "The promised LAND or a mirage? The puzzling divergence of the euro AREA’S periphery",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2737108?af=R",
           "identifier": "doi:10.1080/02692171.2026.2737108",
           "doi": "10.1080/02692171.2026.2737108",
           "feed_date": "2026-09-25T05:02:24Z",
@@ -854,7 +872,7 @@
         },
         {
           "title": "Environmental impacts of trade and FDI: a scoping review",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2709363?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2709363?af=R",
           "identifier": "doi:10.1080/02692171.2026.2709363",
           "doi": "10.1080/02692171.2026.2709363",
           "feed_date": "2026-09-02T09:59:48Z",
@@ -863,7 +881,7 @@
         },
         {
           "title": "Fiscal imperialism through intangible asset transfer pricing: A monopsony power critique of the Transactional Net Margin Method",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2715380?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2715380?af=R",
           "identifier": "doi:10.1080/02692171.2026.2715380",
           "doi": "10.1080/02692171.2026.2715380",
           "feed_date": "2026-08-11T04:02:46Z",
@@ -872,7 +890,7 @@
         },
         {
           "title": "From finance to empowerment and happiness: an analysis of women’s participation in self-help groups",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2709364?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2709364?af=R",
           "identifier": "doi:10.1080/02692171.2026.2709364",
           "doi": "10.1080/02692171.2026.2709364",
           "feed_date": "2026-08-10T11:34:14Z",
@@ -881,7 +899,7 @@
         },
         {
           "title": "Unequal dividends: exploring digital infrastructure’s role in income inequality across developing Asia",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2698610?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2698610?af=R",
           "identifier": "doi:10.1080/02692171.2026.2698610",
           "doi": "10.1080/02692171.2026.2698610",
           "feed_date": "2026-07-06T04:37:00Z",
@@ -890,7 +908,7 @@
         },
         {
           "title": "A critical review of contemporary workplace challenges",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2695032?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2695032?af=R",
           "identifier": "doi:10.1080/02692171.2026.2695032",
           "doi": "10.1080/02692171.2026.2695032",
           "feed_date": "2026-07-03T09:13:25Z",
@@ -899,7 +917,7 @@
         },
         {
           "title": "Healthcare worker cooperatives: organizational variation and institutional constraints",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2662637?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2662637?af=R",
           "identifier": "doi:10.1080/02692171.2026.2662637",
           "doi": "10.1080/02692171.2026.2662637",
           "feed_date": "2026-06-25T03:49:01Z",
@@ -908,7 +926,7 @@
         },
         {
           "title": "Economic impacts of COVID-19 in China, Taiwan, and Japan",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2688795?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2688795?af=R",
           "identifier": "doi:10.1080/02692171.2026.2688795",
           "doi": "10.1080/02692171.2026.2688795",
           "feed_date": "2026-06-18T03:36:57Z",
@@ -917,7 +935,7 @@
         },
         {
           "title": "Exploring informal institutional contexts of employee ownership prevalence: a legitimacy–enablement framework of organizational forms",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2680311?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2680311?af=R",
           "identifier": "doi:10.1080/02692171.2026.2680311",
           "doi": "10.1080/02692171.2026.2680311",
           "feed_date": "2026-06-02T06:41:22Z",
@@ -926,7 +944,7 @@
         },
         {
           "title": "ESG, firm quality and stock returns: the Asian evidence",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2672995?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2672995?af=R",
           "identifier": "doi:10.1080/02692171.2026.2672995",
           "doi": "10.1080/02692171.2026.2672995",
           "feed_date": "2026-05-13T09:41:42Z",
@@ -935,7 +953,7 @@
         },
         {
           "title": "Governance of social media: a social ownership approach",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2672999?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2672999?af=R",
           "identifier": "doi:10.1080/02692171.2026.2672999",
           "doi": "10.1080/02692171.2026.2672999",
           "feed_date": "2026-05-12T05:05:35Z",
@@ -944,7 +962,7 @@
         },
         {
           "title": "Workplace training and manufacturing wage growth: evidence from the Ethiopian industrial parks",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2662632?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2662632?af=R",
           "identifier": "doi:10.1080/02692171.2026.2662632",
           "doi": "10.1080/02692171.2026.2662632",
           "feed_date": "2026-04-29T09:15:25Z",
@@ -953,7 +971,7 @@
         },
         {
           "title": "Sustained exchange rate misalignments and long-run growth",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2666154?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2666154?af=R",
           "identifier": "doi:10.1080/02692171.2026.2666154",
           "doi": "10.1080/02692171.2026.2666154",
           "feed_date": "2026-04-29T01:20:53Z",
@@ -962,7 +980,7 @@
         },
         {
           "title": "Governance for whom? The heterogeneous effects of institutional reforms in shaping income inequality",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2658507?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2658507?af=R",
           "identifier": "doi:10.1080/02692171.2026.2658507",
           "doi": "10.1080/02692171.2026.2658507",
           "feed_date": "2026-04-15T07:09:16Z",
@@ -971,7 +989,7 @@
         },
         {
           "title": "Opportunities in employee ownership research",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2651865?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2651865?af=R",
           "identifier": "doi:10.1080/02692171.2026.2651865",
           "doi": "10.1080/02692171.2026.2651865",
           "feed_date": "2026-04-06T06:43:47Z",
@@ -980,7 +998,7 @@
         },
         {
           "title": "Post-Keynesian demand-following and Neoclassical supply-leading hypotheses in relation to financialisation on Microfinance Banks in Sub-Saharan Africa",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2652519?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2652519?af=R",
           "identifier": "doi:10.1080/02692171.2026.2652519",
           "doi": "10.1080/02692171.2026.2652519",
           "feed_date": "2026-04-05T09:23:42Z",
@@ -989,7 +1007,7 @@
         },
         {
           "title": "Redistribution that backfires? profit-led demand and accumulation in Brazil (2000–2021)",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2648522?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2648522?af=R",
           "identifier": "doi:10.1080/02692171.2026.2648522",
           "doi": "10.1080/02692171.2026.2648522",
           "feed_date": "2026-03-25T12:18:49Z",
@@ -998,7 +1016,7 @@
         },
         {
           "title": "Does climate stabilization mean the end of economic growth? A critical assessment of the degrowth hypothesis",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2633184?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2633184?af=R",
           "identifier": "doi:10.1080/02692171.2026.2633184",
           "doi": "10.1080/02692171.2026.2633184",
           "feed_date": "2026-03-23T09:24:14Z",
@@ -1007,7 +1025,7 @@
         },
         {
           "title": "Exploring the development and valuation of human capital using principles of learning management: lessons gained from employee ownership",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2649484?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2649484?af=R",
           "identifier": "doi:10.1080/02692171.2026.2649484",
           "doi": "10.1080/02692171.2026.2649484",
           "feed_date": "2026-03-21T09:30:28Z",
@@ -1016,7 +1034,7 @@
         },
         {
           "title": "Wage shares and demand regimes in Central America: an empirical analysis for Costa Rica, El Salvador, Honduras, Nicaragua, and Panama, 1970–2016",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624625?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624625?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624625",
           "doi": "10.1080/02692171.2026.2624625",
           "feed_date": "2026-03-17T12:23:04Z",
@@ -1025,7 +1043,7 @@
         },
         {
           "title": "Circular and Bio Economy Barriers and Drivers in Worker Cooperatives",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634171?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634171?af=R",
           "identifier": "doi:10.1080/02692171.2026.2634171",
           "doi": "10.1080/02692171.2026.2634171",
           "feed_date": "2026-03-08T06:37:07Z",
@@ -1034,7 +1052,7 @@
         },
         {
           "title": "Impact of demographic characteristics on the perception of stewardship in employee-owned companies",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2636146?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2636146?af=R",
           "identifier": "doi:10.1080/02692171.2026.2636146",
           "doi": "10.1080/02692171.2026.2636146",
           "feed_date": "2026-02-27T11:41:11Z",
@@ -1043,7 +1061,7 @@
         },
         {
           "title": "Outsourcing and the globalization of exploitation: declining labor shares in manufacturing global value chains",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634941?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634941?af=R",
           "identifier": "doi:10.1080/02692171.2026.2634941",
           "doi": "10.1080/02692171.2026.2634941",
           "feed_date": "2026-02-27T08:13:26Z",
@@ -1052,7 +1070,7 @@
         },
         {
           "title": "Are employers’ responses to demand shocks hindered by labour laws? Plant-level evidence from India",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634942?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634942?af=R",
           "identifier": "doi:10.1080/02692171.2026.2634942",
           "doi": "10.1080/02692171.2026.2634942",
           "feed_date": "2026-02-21T05:06:18Z",
@@ -1061,7 +1079,7 @@
         },
         {
           "title": "Corporate Financial Literacy as an organizational capability in worker cooperatives: evidence from MONDRAGON",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2631783?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631783?af=R",
           "identifier": "doi:10.1080/02692171.2026.2631783",
           "doi": "10.1080/02692171.2026.2631783",
           "feed_date": "2026-02-20T08:49:22Z",
@@ -1070,7 +1088,7 @@
         },
         {
           "title": "‘Mondragon making sense’ or how cooperative training programs can contribute to strengthening cooperative identity",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2634177?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634177?af=R",
           "identifier": "doi:10.1080/02692171.2026.2634177",
           "doi": "10.1080/02692171.2026.2634177",
           "feed_date": "2026-02-19T05:24:42Z",
@@ -1079,7 +1097,7 @@
         },
         {
           "title": "Trust, voice, and ownership: why ESOP firms may be better positioned for AI adoption",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2631080?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631080?af=R",
           "identifier": "doi:10.1080/02692171.2026.2631080",
           "doi": "10.1080/02692171.2026.2631080",
           "feed_date": "2026-02-16T09:03:45Z",
@@ -1088,7 +1106,7 @@
         },
         {
           "title": "Employee ownership and employee attitudes: a study of participation in problem solving as a mediator with US-based 100% ESOP firms",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2629835?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2629835?af=R",
           "identifier": "doi:10.1080/02692171.2026.2629835",
           "doi": "10.1080/02692171.2026.2629835",
           "feed_date": "2026-02-13T08:26:52Z",
@@ -1097,7 +1115,7 @@
         },
         {
           "title": "Do group incentives enhance coworker helping? An experimental evaluation",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624633?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624633?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624633",
           "doi": "10.1080/02692171.2026.2624633",
           "feed_date": "2026-02-07T05:16:37Z",
@@ -1106,7 +1124,7 @@
         },
         {
           "title": "The productivity effects of employee ownership, profit sharing and worker representation on boards",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2623156?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2623156?af=R",
           "identifier": "doi:10.1080/02692171.2026.2623156",
           "doi": "10.1080/02692171.2026.2623156",
           "feed_date": "2026-02-06T10:29:13Z",
@@ -1115,7 +1133,7 @@
         },
         {
           "title": "Employee ownership as an institutional problem of adoption, diffusion, and learning",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624627?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624627?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624627",
           "doi": "10.1080/02692171.2026.2624627",
           "feed_date": "2026-02-03T08:47:31Z",
@@ -1124,7 +1142,7 @@
         },
         {
           "title": "Employment retention and recovery during the COVID-19 pandemic: insights from urban labour force panel data in India",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2624630?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624630?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624630",
           "doi": "10.1080/02692171.2026.2624630",
           "feed_date": "2026-02-03T02:08:59Z",
@@ -1133,7 +1151,7 @@
         },
         {
           "title": "The economics and finance of dividend-based labour remuneration and tradable shares in worker cooperatives",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622370?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622370?af=R",
           "identifier": "doi:10.1080/02692171.2026.2622370",
           "doi": "10.1080/02692171.2026.2622370",
           "feed_date": "2026-02-02T01:19:30Z",
@@ -1142,7 +1160,7 @@
         },
         {
           "title": "Employee profit-sharing in not-for-profits using the employee ownership trust to facilitate employees sharing part of not-for-profit organisations’ surpluses",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622366?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622366?af=R",
           "identifier": "doi:10.1080/02692171.2026.2622366",
           "doi": "10.1080/02692171.2026.2622366",
           "feed_date": "2026-01-31T02:40:55Z",
@@ -1151,7 +1169,7 @@
         },
         {
           "title": "Shared capitalism and internal control: a conceptual framework for understanding how employee ownership shapes control systems",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2622362?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622362?af=R",
           "identifier": "doi:10.1080/02692171.2026.2622362",
           "doi": "10.1080/02692171.2026.2622362",
           "feed_date": "2026-01-31T02:14:55Z",
@@ -1160,7 +1178,7 @@
         },
         {
           "title": "The EO Mindset: a behavioural model for Employee ownership",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2619601?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619601?af=R",
           "identifier": "doi:10.1080/02692171.2026.2619601",
           "doi": "10.1080/02692171.2026.2619601",
           "feed_date": "2026-01-30T04:18:11Z",
@@ -1169,7 +1187,7 @@
         },
         {
           "title": "The social construction of talent in employee-owned organisations: evidence from the MONDRAGON cooperative group",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2026.2619167?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619167?af=R",
           "identifier": "doi:10.1080/02692171.2026.2619167",
           "doi": "10.1080/02692171.2026.2619167",
           "feed_date": "2026-01-22T01:06:37Z",
@@ -1178,7 +1196,7 @@
         },
         {
           "title": "Beyond capitalism: cooperativism as a systemic alternative towards economic democracy",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2602519?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2602519?af=R",
           "identifier": "doi:10.1080/02692171.2025.2602519",
           "doi": "10.1080/02692171.2025.2602519",
           "feed_date": "2025-12-24T09:03:56Z",
@@ -1187,7 +1205,7 @@
         },
         {
           "title": "Gender inequality amidst economic growth: Empirical insights from India",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2606383?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2606383?af=R",
           "identifier": "doi:10.1080/02692171.2025.2606383",
           "doi": "10.1080/02692171.2025.2606383",
           "feed_date": "2025-12-19T06:12:48Z",
@@ -1196,7 +1214,7 @@
         },
         {
           "title": "Decency and employee ownership",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590463?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590463?af=R",
           "identifier": "doi:10.1080/02692171.2025.2590463",
           "doi": "10.1080/02692171.2025.2590463",
           "feed_date": "2025-12-09T05:00:39Z",
@@ -1205,7 +1223,7 @@
         },
         {
           "title": "Why ‘fair market valuations’ are inappropirate for employee-owned firms and partnerships",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2596104?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596104?af=R",
           "identifier": "doi:10.1080/02692171.2025.2596104",
           "doi": "10.1080/02692171.2025.2596104",
           "feed_date": "2025-12-07T11:45:58Z",
@@ -1214,7 +1232,7 @@
         },
         {
           "title": "Linking informal economy and economic complexity: an empirical approach in Sub-Saharan Africa",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590461?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590461?af=R",
           "identifier": "doi:10.1080/02692171.2025.2590461",
           "doi": "10.1080/02692171.2025.2590461",
           "feed_date": "2025-12-07T11:37:27Z",
@@ -1223,7 +1241,7 @@
         },
         {
           "title": "An innovation-driven structural model of national economic growth: a longitudinal study using PLS-SEM on global data",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590478?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590478?af=R",
           "identifier": "doi:10.1080/02692171.2025.2590478",
           "doi": "10.1080/02692171.2025.2590478",
           "feed_date": "2025-12-04T10:58:04Z",
@@ -1232,7 +1250,7 @@
         },
         {
           "title": "Institutional change and the new mode of development: the Spanish case (1975–2023)",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2590466?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590466?af=R",
           "identifier": "doi:10.1080/02692171.2025.2590466",
           "doi": "10.1080/02692171.2025.2590466",
           "feed_date": "2025-12-02T10:48:16Z",
@@ -1241,7 +1259,7 @@
         },
         {
           "title": "Investigating the impact of ownership dispersion on agency costs and economic performance in UK EOTs",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2596109?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596109?af=R",
           "identifier": "doi:10.1080/02692171.2025.2596109",
           "doi": "10.1080/02692171.2025.2596109",
           "feed_date": "2025-11-30T03:16:02Z",
@@ -1250,7 +1268,7 @@
         },
         {
           "title": "Dual impact of financialization on total factor productivity: empirical evidence from South Korean non-financial firms (1994–2022)",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2593895?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2593895?af=R",
           "identifier": "doi:10.1080/02692171.2025.2593895",
           "doi": "10.1080/02692171.2025.2593895",
           "feed_date": "2025-11-26T03:20:54Z",
@@ -1259,7 +1277,7 @@
         },
         {
           "title": "Energy poverty and premature deindustrialization: evidence from middle-income countries",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2582823?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2582823?af=R",
           "identifier": "doi:10.1080/02692171.2025.2582823",
           "doi": "10.1080/02692171.2025.2582823",
           "feed_date": "2025-11-04T10:38:23Z",
@@ -1268,7 +1286,7 @@
         },
         {
           "title": "Unraveling the relationship between entrepreneurial ecosystems and sustainable development: the mediating role of innovation in a macroeconomic panel data study",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568372?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568372?af=R",
           "identifier": "doi:10.1080/02692171.2025.2568372",
           "doi": "10.1080/02692171.2025.2568372",
           "feed_date": "2025-10-23T02:14:37Z",
@@ -1277,7 +1295,7 @@
         },
         {
           "title": "VAT dependence, poverty and global export performance: an Optimal Taxation Theory approach in lower-middle-income economies",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2573370?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2573370?af=R",
           "identifier": "doi:10.1080/02692171.2025.2573370",
           "doi": "10.1080/02692171.2025.2573370",
           "feed_date": "2025-10-14T05:15:13Z",
@@ -1286,7 +1304,7 @@
         },
         {
           "title": "Individualism and financial inclusion for females",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568374?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568374?af=R",
           "identifier": "doi:10.1080/02692171.2025.2568374",
           "doi": "10.1080/02692171.2025.2568374",
           "feed_date": "2025-10-09T09:26:33Z",
@@ -1295,7 +1313,7 @@
         },
         {
           "title": "Gender Inequality as a predictor of Hunger: Evidence from a cross-country analysis",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2568371?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2568371?af=R",
           "identifier": "doi:10.1080/02692171.2025.2568371",
           "doi": "10.1080/02692171.2025.2568371",
           "feed_date": "2025-10-06T10:56:58Z",
@@ -1304,7 +1322,7 @@
         },
         {
           "title": "The relationship between corporate performance and ESG disclosure and performance: evidence from G20 countries",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2531756?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2531756?af=R",
           "identifier": "doi:10.1080/02692171.2025.2531756",
           "doi": "10.1080/02692171.2025.2531756",
           "feed_date": "2025-07-11T05:00:37Z",
@@ -1313,7 +1331,7 @@
         },
         {
           "title": "Local fiscal fragility, state capacity, and mortality rates during the COVID-19 pandemic: evidence from Brazilian municipalities",
-          "link": "https://srhe.tandfonline.com/doi/full/10.1080/02692171.2025.2531754?af=R",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2531754?af=R",
           "identifier": "doi:10.1080/02692171.2025.2531754",
           "doi": "10.1080/02692171.2025.2531754",
           "feed_date": "2025-07-10T03:04:05Z",
@@ -1325,7 +1343,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2283,7 +2301,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3718,14 +3736,32 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-11T00:14:45.410079+00:00",
+      "checked_utc": "2026-12-12T00:33:26.376131+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 54,
+      "items_count": 55,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Irene Brunetti, Chiara Mussida</p>"
+        },
+        {
+          "title": "The road to jobs expansion: vertical spillover effect of the implementation of China's anti-monopoly law",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Kun Li, Jin Hu, Hao Wei</p>"
+        },
         {
           "title": "Industrial Price Dynamics and Structural Transformation in Brazil (1990–2023)",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all",
@@ -3808,6 +3844,15 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
+          "title": "Dynamics of agricultural land-use: An evolutionary model of decline, inertia, and relaunch",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002043",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Pedro Lopez-Merino, Paolo Zeppini, Nathalie Lazaric</p>"
+        },
+        {
           "title": "Competition and the self-organization of profit rates",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002079",
@@ -3824,15 +3869,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Tianjian Huang, Liang Wang, Haoquan Huang</p>"
-        },
-        {
-          "title": "From the bottom to the top: AI complementarity and wage outcomes across the entire distribution in Italy",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002146",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Irene Brunetti, Chiara Mussida</p>"
         },
         {
           "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
@@ -3869,15 +3905,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 3 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Jieyi Li, Ling Tang, Ling Li, Qing Yu, Shouyang Wang</p>"
-        },
-        {
-          "title": "The Road to Jobs Expansion: Vertical Spillover Effect of the Implementation of China's Anti-Monopoly Law",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002055",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 2 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Kun Li, Jin Hu, Hao Wei</p>"
         },
         {
           "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",
