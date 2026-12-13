@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-12T23:08:22.360160Z",
-  "total_historical_articles": 550,
-  "new_this_run": 3,
+  "generated_utc": "2026-12-13T22:53:45.217032Z",
+  "total_historical_articles": 552,
+  "new_this_run": 2,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 0,
-    "International Journal of Political Economy": 1,
+    "Economic Systems Research": 1,
+    "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 2
+    "Structural Change and Economic Dynamics": 1
   },
   "feeds": [
     {
@@ -27,12 +27,12 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Review of Applied Economics",
@@ -52,11 +52,29 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 2
+      "new": 1
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "4ba44e7f26db6b4b10bb86a4",
+      "journal": "Economic Systems Research",
+      "title": "Who ‘produces’ the tax component of GDP? A cross-country assessment with old and new estimation methods",
+      "doi": "10.1080/09535314.2026.2746610",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2746610?af=R",
+      "feed_date": "2026-12-13T04:40:01Z",
+      "first_seen_utc": "2026-12-13T22:53:45.217032Z"
+    },
+    {
+      "id": "e5b53534e3d520e0a54ce8a8",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-13T22:53:45.217032Z"
+    },
     {
       "id": "d6b9fd4c132efac556a873e6",
       "journal": "International Journal of Political Economy",
@@ -267,7 +285,7 @@
     {
       "id": "a42677f034742f8256ff75b2",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Resurrecting the System of Closed Accounting: A Sectoral Balance Approach to Monetary Policy Shock Transmission in the Euro Area",
+      "title": "Resurrecting the system of closed accounting: A sectoral balance approach to monetary policy shock transmission in the euro area",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
       "feed_date": null,
