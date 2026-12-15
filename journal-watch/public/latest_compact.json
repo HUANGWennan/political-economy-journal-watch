@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-13T22:53:45.217032+00:00",
+  "generated_utc": "2026-12-15T03:41:20.358301+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,9 +9,9 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
-      "possibly_stale": false,
+      "possibly_stale": true,
       "total_feed_items": 10,
       "items": [
         {
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -294,12 +294,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2733591?af=R",
           "doi": "10.1080/08911916.2026.2733591",
           "feed_date": "2026-09-18T04:38:10Z"
-        },
-        {
-          "title": "The Potential of Public Credit Funds",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2730245?af=R",
-          "doi": "10.1080/08911916.2026.2730245",
-          "feed_date": "2026-09-15T07:37:07Z"
         }
       ],
       "filtered_or_capped": false,
@@ -308,7 +302,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -380,7 +374,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
       "total_feed_items": 105,
@@ -602,7 +596,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": "2026-12-08T10:06:48Z",
       "possibly_stale": false,
       "total_feed_items": 158,
@@ -854,11 +848,17 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 58,
+      "total_feed_items": 59,
       "items": [
+        {
+          "title": "Divergence: Unconditional, conditional and in OECD",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "Resurrecting the system of closed accounting: A sectoral balance approach to monetary policy shock transmission in the euro area",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
@@ -952,6 +952,12 @@
         {
           "title": "Beyond gravity: Geopolitics and multilayer network dependence in global edible oil trade",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001876?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1084,18 +1090,6 @@
         {
           "title": "How do energy transition policies affect corporate sustainability? Evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001724?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Complex to compete? The role of global value chains and relatedness density in driving the economic complexity of EU regions",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001736?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Park-targeted greening on firm productivity and emissions: Evidence from China’s national eco-industrial park program",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001700?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

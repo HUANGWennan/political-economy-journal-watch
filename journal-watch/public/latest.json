@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-13T22:53:45.217032+00:00",
+  "generated_utc": "2026-12-15T03:41:20.358301+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,13 +9,13 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
       "items_count": 10,
       "latest_feed_date": "2026-11-30T00:00:00Z",
-      "possibly_stale": false,
+      "possibly_stale": true,
       "items": [
         {
           "title": "List of Referees",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -790,7 +790,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1361,7 +1361,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2319,7 +2319,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3754,14 +3754,23 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-13T22:53:45.217032+00:00",
+      "checked_utc": "2026-12-15T03:41:20.358301+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 58,
+      "items_count": 59,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "Divergence: Unconditional, conditional and in OECD",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Chander Kant</p>"
+        },
         {
           "title": "Resurrecting the system of closed accounting: A sectoral balance approach to monetary policy shock transmission in the euro area",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002134?dgcid=rss_sd_all",
@@ -3905,6 +3914,15 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
+        },
+        {
+          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 13 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Taras Kryvyy, Karolina Safarzynska</p>"
         },
         {
           "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
@@ -4265,15 +4283,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): </p>"
-        },
-        {
-          "title": "Divergence: Unconditional, Conditional and in OECD",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 20 November 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Chander Kant</p>"
         },
         {
           "title": "Impacts of Public-Private International Sustainable Finance on Achieving Global Climate Goals Through Innovation and Technology Diffusion",

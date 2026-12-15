@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-13T22:53:45.217032Z",
-  "total_historical_articles": 552,
-  "new_this_run": 2,
+  "generated_utc": "2026-12-15T03:41:20.358301Z",
+  "total_historical_articles": 553,
+  "new_this_run": 1,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 1,
+    "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
@@ -27,7 +27,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Journal of Political Economy",
@@ -57,6 +57,15 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "279f13dc2aec5600db2e93de",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-15T03:41:20.358301Z"
+    },
     {
       "id": "4ba44e7f26db6b4b10bb86a4",
       "journal": "Economic Systems Research",
@@ -546,7 +555,7 @@
     {
       "id": "d699a8d024e2cf3ff40a689e",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Divergence: Unconditional, Conditional and in OECD",
+      "title": "Divergence: Unconditional, conditional and in OECD",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001967?dgcid=rss_sd_all",
       "feed_date": null,
