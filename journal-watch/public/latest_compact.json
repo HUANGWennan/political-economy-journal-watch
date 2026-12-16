@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-16T02:57:41.394630+00:00",
+  "generated_utc": "2026-12-16T17:58:46.429241+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -302,7 +302,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -374,7 +374,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": "2026-12-09T03:41:40Z",
       "possibly_stale": false,
       "total_feed_items": 105,
@@ -582,12 +582,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737145?af=R",
           "doi": "10.1080/13563467.2026.2737145",
           "feed_date": "2026-09-23T01:59:13Z"
-        },
-        {
-          "title": "Care without value: institutional valuation and social reproduction",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2734184?af=R",
-          "doi": "10.1080/13563467.2026.2734184",
-          "feed_date": "2026-09-17T08:29:00Z"
         }
       ],
       "filtered_or_capped": false,
@@ -596,11 +590,59 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
-      "latest_feed_date": "2026-12-08T10:06:48Z",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
+      "latest_feed_date": "2026-12-15T03:23:08Z",
       "possibly_stale": false,
-      "total_feed_items": 158,
+      "total_feed_items": 166,
       "items": [
+        {
+          "title": "History of Indian Economic Thought on Trade Since Independence",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2772085?af=R",
+          "doi": "10.1080/09538259.2026.2772085",
+          "feed_date": "2026-12-15T03:23:08Z"
+        },
+        {
+          "title": "Why We Should Stop Obsessing About Finance and Start Talking About Taxation",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2770758?af=R",
+          "doi": "10.1080/09538259.2026.2770758",
+          "feed_date": "2026-12-15T03:22:36Z"
+        },
+        {
+          "title": "Nonproductive Expansion and Financialization: A Marxian Input–Output Analysis of Mexico, the United States, and Canada after the Great Recession",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773678?af=R",
+          "doi": "10.1080/09538259.2026.2773678",
+          "feed_date": "2026-12-15T03:22:35Z"
+        },
+        {
+          "title": "Refreshing an Undergraduate Module in the History of Economic Thought: Making the Case for ‘Aporetic’ HET",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771467?af=R",
+          "doi": "10.1080/09538259.2026.2771467",
+          "feed_date": "2026-12-15T03:21:19Z"
+        },
+        {
+          "title": "Heterodox Economics: The Contribution of Regulation Theory",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2775447?af=R",
+          "doi": "10.1080/09538259.2026.2775447",
+          "feed_date": "2026-12-15T03:21:07Z"
+        },
+        {
+          "title": "The History of Economic Thought in Argentine Economics Curricula: From the Museum of Old Theories to Absent Omnipresence",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771468?af=R",
+          "doi": "10.1080/09538259.2026.2771468",
+          "feed_date": "2026-12-15T03:00:01Z"
+        },
+        {
+          "title": "Investment Under Financial Constraints and Structural Change: The Role of Intangible Capital in Japan",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2768899?af=R",
+          "doi": "10.1080/09538259.2026.2768899",
+          "feed_date": "2026-12-15T02:58:04Z"
+        },
+        {
+          "title": "How Brazil Reproduces Pluralistic Teaching in the History of Economic Thought: Historical Foundations and Institutional Feedback Loops",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765361?af=R",
+          "doi": "10.1080/09538259.2026.2765361",
+          "feed_date": "2026-12-15T02:57:22Z"
+        },
         {
           "title": "A Progressive Macroeconomic Policy Framework",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764758?af=R",
@@ -792,54 +834,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2746450?af=R",
           "doi": "10.1080/09538259.2026.2746450",
           "feed_date": "2026-10-28T11:18:38Z"
-        },
-        {
-          "title": "Liberal Socialism: An Effort at Common Ground",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2739452?af=R",
-          "doi": "10.1080/09538259.2026.2739452",
-          "feed_date": "2026-10-20T07:22:14Z"
-        },
-        {
-          "title": "The French Translation of Keynes’s General Theory (1938–39): A Revelation, not a Revolution",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2737405?af=R",
-          "doi": "10.1080/09538259.2026.2737405",
-          "feed_date": "2026-10-20T02:14:57Z"
-        },
-        {
-          "title": "Economic Resiliency and its Breaking Points",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2737409?af=R",
-          "doi": "10.1080/09538259.2026.2737409",
-          "feed_date": "2026-10-07T09:45:35Z"
-        },
-        {
-          "title": "Why Philosophical Components are Needed in Teaching Political Economy",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2726926?af=R",
-          "doi": "10.1080/09538259.2026.2726926",
-          "feed_date": "2026-10-01T09:30:26Z"
-        },
-        {
-          "title": "Employee Ownership: Tocqueville’s Idea Whose Time may Have Come",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2737839?af=R",
-          "doi": "10.1080/09538259.2026.2737839",
-          "feed_date": "2026-10-01T09:28:56Z"
-        },
-        {
-          "title": "Financialization, Industrial Sabotage and Income Distribution: A Veblenian Perspective",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2717552?af=R",
-          "doi": "10.1080/09538259.2026.2717552",
-          "feed_date": "2026-10-01T06:54:13Z"
-        },
-        {
-          "title": "Economic Expertise in Neoliberal Governance: Alberto Alesina as a Case Study",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2725195?af=R",
-          "doi": "10.1080/09538259.2026.2725195",
-          "feed_date": "2026-10-01T03:44:25Z"
-        },
-        {
-          "title": "Food Commodity Markets in an Age of Overlapping Emergencies: The Case for Price Stabilization",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2706002?af=R",
-          "doi": "10.1080/09538259.2026.2706002",
-          "feed_date": "2026-10-01T03:44:08Z"
         }
       ],
       "filtered_or_capped": true,
@@ -848,11 +842,17 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 60,
+      "total_feed_items": 61,
       "items": [
+        {
+          "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "Impacts of multi-channel public appeals on urban environmental efficiency: Evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002067?dgcid=rss_sd_all",
@@ -962,6 +962,12 @@
           "feed_date": null
         },
         {
+          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
           "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
           "doi": null,
@@ -970,12 +976,6 @@
         {
           "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1084,12 +1084,6 @@
         {
           "title": "The great bifurcation: Tradability, structural change, and the future of U.S. productivity",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001645?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Beyond productivity: Does ICT agglomeration drive regional eco-efficiency?",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001682?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

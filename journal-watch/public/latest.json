@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-16T02:57:41.394630+00:00",
+  "generated_utc": "2026-12-16T17:58:46.429241+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -790,7 +790,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1361,7 +1361,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2319,14 +2319,86 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 158,
-      "latest_feed_date": "2026-12-08T10:06:48Z",
+      "items_count": 166,
+      "latest_feed_date": "2026-12-15T03:23:08Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "History of Indian Economic Thought on Trade Since Independence",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2772085?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2772085",
+          "doi": "10.1080/09538259.2026.2772085",
+          "feed_date": "2026-12-15T03:23:08Z",
+          "raw_date": "2026-12-15T03:23:08Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Why We Should Stop Obsessing About Finance and Start Talking About Taxation",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2770758?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2770758",
+          "doi": "10.1080/09538259.2026.2770758",
+          "feed_date": "2026-12-15T03:22:36Z",
+          "raw_date": "2026-12-15T03:22:36Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Nonproductive Expansion and Financialization: A Marxian Input–Output Analysis of Mexico, the United States, and Canada after the Great Recession",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773678?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2773678",
+          "doi": "10.1080/09538259.2026.2773678",
+          "feed_date": "2026-12-15T03:22:35Z",
+          "raw_date": "2026-12-15T03:22:35Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Refreshing an Undergraduate Module in the History of Economic Thought: Making the Case for ‘Aporetic’ HET",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771467?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2771467",
+          "doi": "10.1080/09538259.2026.2771467",
+          "feed_date": "2026-12-15T03:21:19Z",
+          "raw_date": "2026-12-15T03:21:19Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Heterodox Economics: The Contribution of Regulation Theory",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2775447?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2775447",
+          "doi": "10.1080/09538259.2026.2775447",
+          "feed_date": "2026-12-15T03:21:07Z",
+          "raw_date": "2026-12-15T03:21:07Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "The History of Economic Thought in Argentine Economics Curricula: From the Museum of Old Theories to Absent Omnipresence",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771468?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2771468",
+          "doi": "10.1080/09538259.2026.2771468",
+          "feed_date": "2026-12-15T03:00:01Z",
+          "raw_date": "2026-12-15T03:00:01Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Investment Under Financial Constraints and Structural Change: The Role of Intangible Capital in Japan",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2768899?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2768899",
+          "doi": "10.1080/09538259.2026.2768899",
+          "feed_date": "2026-12-15T02:58:04Z",
+          "raw_date": "2026-12-15T02:58:04Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "How Brazil Reproduces Pluralistic Teaching in the History of Economic Thought: Historical Foundations and Institutional Feedback Loops",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765361?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2765361",
+          "doi": "10.1080/09538259.2026.2765361",
+          "feed_date": "2026-12-15T02:57:22Z",
+          "raw_date": "2026-12-15T02:57:22Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "A Progressive Macroeconomic Policy Framework",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2764758?af=R",
@@ -3754,14 +3826,23 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-16T02:57:41.394630+00:00",
+      "checked_utc": "2026-12-16T17:58:46.429241+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 60,
+      "items_count": 61,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Alessandro Spelta, Nicolò Pecora, Arnaud Dragicevic</p>"
+        },
         {
           "title": "Impacts of multi-channel public appeals on urban environmental efficiency: Evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002067?dgcid=rss_sd_all",
@@ -3925,6 +4006,15 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
+          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 16 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Jorge Thompson Araujo, João Gabriel de Araujo Oliveira, Joanilio Rodolpho Teixeira</p>"
+        },
+        {
           "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201",
@@ -3941,15 +4031,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 13 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Taras Kryvyy, Karolina Safarzynska</p>"
-        },
-        {
-          "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 12 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Alessandro Spelta, Nicolò Pecora, Arnaud Dragicevic</p>"
         },
         {
           "title": "Kuznets at 70_Preface",

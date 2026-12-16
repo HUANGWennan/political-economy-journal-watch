@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-16T02:57:41.394630Z",
-  "total_historical_articles": 554,
-  "new_this_run": 1,
+  "generated_utc": "2026-12-16T17:58:46.429241Z",
+  "total_historical_articles": 563,
+  "new_this_run": 9,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
@@ -10,7 +10,7 @@
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
-    "Review of Political Economy": 0,
+    "Review of Political Economy": 8,
     "Structural Change and Economic Dynamics": 1
   },
   "feeds": [
@@ -47,7 +47,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 8
     },
     {
       "journal": "Structural Change and Economic Dynamics",
@@ -57,6 +57,87 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "b95611471dbf4d1c275664e6",
+      "journal": "Review of Political Economy",
+      "title": "History of Indian Economic Thought on Trade Since Independence",
+      "doi": "10.1080/09538259.2026.2772085",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2772085?af=R",
+      "feed_date": "2026-12-15T03:23:08Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "0d8e1ce0d1ed365b43d7cdc0",
+      "journal": "Review of Political Economy",
+      "title": "Why We Should Stop Obsessing About Finance and Start Talking About Taxation",
+      "doi": "10.1080/09538259.2026.2770758",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2770758?af=R",
+      "feed_date": "2026-12-15T03:22:36Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "3062cdccb6b5e613c678e1cb",
+      "journal": "Review of Political Economy",
+      "title": "Nonproductive Expansion and Financialization: A Marxian Input–Output Analysis of Mexico, the United States, and Canada after the Great Recession",
+      "doi": "10.1080/09538259.2026.2773678",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773678?af=R",
+      "feed_date": "2026-12-15T03:22:35Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "e5ae4cb316f74d86ed9c888f",
+      "journal": "Review of Political Economy",
+      "title": "Refreshing an Undergraduate Module in the History of Economic Thought: Making the Case for ‘Aporetic’ HET",
+      "doi": "10.1080/09538259.2026.2771467",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771467?af=R",
+      "feed_date": "2026-12-15T03:21:19Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "9de45662a45d7ec8e1b57701",
+      "journal": "Review of Political Economy",
+      "title": "Heterodox Economics: The Contribution of Regulation Theory",
+      "doi": "10.1080/09538259.2026.2775447",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2775447?af=R",
+      "feed_date": "2026-12-15T03:21:07Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "33c579e101687908b23db439",
+      "journal": "Review of Political Economy",
+      "title": "The History of Economic Thought in Argentine Economics Curricula: From the Museum of Old Theories to Absent Omnipresence",
+      "doi": "10.1080/09538259.2026.2771468",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2771468?af=R",
+      "feed_date": "2026-12-15T03:00:01Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "b93a8ebb51429242a14cb1ad",
+      "journal": "Review of Political Economy",
+      "title": "Investment Under Financial Constraints and Structural Change: The Role of Intangible Capital in Japan",
+      "doi": "10.1080/09538259.2026.2768899",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2768899?af=R",
+      "feed_date": "2026-12-15T02:58:04Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "b0fd7ed82f51640d19d405c1",
+      "journal": "Review of Political Economy",
+      "title": "How Brazil Reproduces Pluralistic Teaching in the History of Economic Thought: Historical Foundations and Institutional Feedback Loops",
+      "doi": "10.1080/09538259.2026.2765361",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2765361?af=R",
+      "feed_date": "2026-12-15T02:57:22Z",
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
+    {
+      "id": "d9755cfe054aebf9e4509f5d",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-16T17:58:46.429241Z"
+    },
     {
       "id": "ee90a893be366958ffd82e73",
       "journal": "Structural Change and Economic Dynamics",
