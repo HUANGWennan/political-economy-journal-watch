@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-15T03:41:20.358301Z",
-  "total_historical_articles": 553,
+  "generated_utc": "2026-12-16T02:57:41.394630Z",
+  "total_historical_articles": 554,
   "new_this_run": 1,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
@@ -57,6 +57,15 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "ee90a893be366958ffd82e73",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-16T02:57:41.394630Z"
+    },
     {
       "id": "279f13dc2aec5600db2e93de",
       "journal": "Structural Change and Economic Dynamics",
