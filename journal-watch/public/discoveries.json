@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-17T14:24:08.110207Z",
-  "total_historical_articles": 563,
-  "new_this_run": 0,
+  "generated_utc": "2026-12-18T13:55:52.122173Z",
+  "total_historical_articles": 566,
+  "new_this_run": 3,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 0,
-    "Review of Political Economy": 0,
+    "New Political Economy": 1,
+    "Review of Political Economy": 2,
     "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
@@ -42,12 +42,12 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 2
     },
     {
       "journal": "Structural Change and Economic Dynamics",
@@ -57,6 +57,33 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "b8babbf5ff5e130bd2942f37",
+      "journal": "New Political Economy",
+      "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
+      "doi": "10.1080/13563467.2026.2773450",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2773450?af=R",
+      "feed_date": "2026-12-16T02:21:15Z",
+      "first_seen_utc": "2026-12-18T13:55:52.122173Z"
+    },
+    {
+      "id": "5e49a2d5bc3a4f84cc20f86e",
+      "journal": "Review of Political Economy",
+      "title": "Waging the Battle of Ideas",
+      "doi": "10.1080/09538259.2026.2773680",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773680?af=R",
+      "feed_date": "2026-12-17T09:04:26Z",
+      "first_seen_utc": "2026-12-18T13:55:52.122173Z"
+    },
+    {
+      "id": "a9ed406bfd747c6f97a1969a",
+      "journal": "Review of Political Economy",
+      "title": "What Kind of HET Textbook for Today? A Personal View",
+      "doi": "10.1080/09538259.2026.2769991",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2769991?af=R",
+      "feed_date": "2026-12-17T09:02:23Z",
+      "first_seen_utc": "2026-12-18T13:55:52.122173Z"
+    },
     {
       "id": "b95611471dbf4d1c275664e6",
       "journal": "Review of Political Economy",
@@ -195,7 +222,7 @@
     {
       "id": "7c22ab6f936f5d07d8b9c6fe",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
+      "title": "Structural transformation in the formal and informal sectors: A decomposition approach",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
       "feed_date": null,
@@ -375,7 +402,7 @@
     {
       "id": "62d868529dad09bbafd4187a",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "AI Technology Application and Employee Compensation: Evidence from China",
+      "title": "AI technology application and employee compensation: evidence from China",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
       "feed_date": null,

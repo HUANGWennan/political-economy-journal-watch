@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-17T14:24:08.110207+00:00",
+  "generated_utc": "2026-12-18T13:55:52.122173+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -790,7 +790,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1361,14 +1361,23 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 105,
-      "latest_feed_date": "2026-12-09T03:41:40Z",
+      "items_count": 106,
+      "latest_feed_date": "2026-12-16T02:21:15Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2773450?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2773450",
+          "doi": "10.1080/13563467.2026.2773450",
+          "feed_date": "2026-12-16T02:21:15Z",
+          "raw_date": "2026-12-16T02:21:15Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Competitive economic statecraft and the peril of Southeast Asia’s clean energy transition: institutions, convergence, and context",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768877?af=R",
@@ -2319,14 +2328,32 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 166,
-      "latest_feed_date": "2026-12-15T03:23:08Z",
+      "items_count": 168,
+      "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Waging the Battle of Ideas",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773680?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2773680",
+          "doi": "10.1080/09538259.2026.2773680",
+          "feed_date": "2026-12-17T09:04:26Z",
+          "raw_date": "2026-12-17T09:04:26Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "What Kind of HET Textbook for Today? A Personal View",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2769991?af=R",
+          "identifier": "doi:10.1080/09538259.2026.2769991",
+          "doi": "10.1080/09538259.2026.2769991",
+          "feed_date": "2026-12-17T09:02:23Z",
+          "raw_date": "2026-12-17T09:02:23Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "History of Indian Economic Thought on Trade Since Independence",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2772085?af=R",
@@ -3826,7 +3853,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
@@ -3834,6 +3861,33 @@
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "AI technology application and employee compensation: evidence from China",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Tianjian Huang, Liang Wang, Haoquan Huang</p>"
+        },
+        {
+          "title": "Structural transformation in the formal and informal sectors: A decomposition approach",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Kiyoyasu Tanaka, Asami Takeda</p>"
+        },
+        {
+          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Taras Kryvyy, Karolina Safarzynska</p>"
+        },
         {
           "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
@@ -4024,15 +4078,6 @@
           "summary_excerpt": "<p>Publication date: Available online 15 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Andrea Carrera, Ángel Valarezo, Cipriano Quirós</p>"
         },
         {
-          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 13 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Taras Kryvyy, Karolina Safarzynska</p>"
-        },
-        {
           "title": "Kuznets at 70_Preface",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X",
@@ -4040,24 +4085,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Ravi R. Kanbur</p>"
-        },
-        {
-          "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Kiyoyasu Tanaka, Asami Takeda</p>"
-        },
-        {
-          "title": "AI Technology Application and Employee Compensation: Evidence from China",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 8 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Tianjian Huang, Liang Wang, Haoquan Huang</p>"
         },
         {
           "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",

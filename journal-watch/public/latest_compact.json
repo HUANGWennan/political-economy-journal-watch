@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-17T14:24:08.110207+00:00",
+  "generated_utc": "2026-12-18T13:55:52.122173+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -296,7 +296,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": "2026-11-20T02:09:11Z",
       "possibly_stale": true,
       "total_feed_items": 62,
@@ -368,11 +368,17 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
-      "latest_feed_date": "2026-12-09T03:41:40Z",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "latest_feed_date": "2026-12-16T02:21:15Z",
       "possibly_stale": false,
-      "total_feed_items": 105,
+      "total_feed_items": 106,
       "items": [
+        {
+          "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2773450?af=R",
+          "doi": "10.1080/13563467.2026.2773450",
+          "feed_date": "2026-12-16T02:21:15Z"
+        },
         {
           "title": "Competitive economic statecraft and the peril of Southeast Asia’s clean energy transition: institutions, convergence, and context",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2768877?af=R",
@@ -584,11 +590,23 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
-      "latest_feed_date": "2026-12-15T03:23:08Z",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
-      "total_feed_items": 166,
+      "total_feed_items": 168,
       "items": [
+        {
+          "title": "Waging the Battle of Ideas",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2773680?af=R",
+          "doi": "10.1080/09538259.2026.2773680",
+          "feed_date": "2026-12-17T09:04:26Z"
+        },
+        {
+          "title": "What Kind of HET Textbook for Today? A Personal View",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2769991?af=R",
+          "doi": "10.1080/09538259.2026.2769991",
+          "feed_date": "2026-12-17T09:02:23Z"
+        },
         {
           "title": "History of Indian Economic Thought on Trade Since Independence",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2772085?af=R",
@@ -816,18 +834,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2746451?af=R",
           "doi": "10.1080/09538259.2026.2746451",
           "feed_date": "2026-10-28T11:44:18Z"
-        },
-        {
-          "title": "The Economics of John Maynard Keynes",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2746448?af=R",
-          "doi": "10.1080/09538259.2026.2746448",
-          "feed_date": "2026-10-28T11:20:32Z"
-        },
-        {
-          "title": "‘Why Did He Do Such a Silly Thing?’: Keynes on Winston Churchill and The Economic Consequences of Mr. Churchill",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2746450?af=R",
-          "doi": "10.1080/09538259.2026.2746450",
-          "feed_date": "2026-10-28T11:18:38Z"
         }
       ],
       "filtered_or_capped": true,
@@ -836,11 +842,29 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-17T14:24:08.110207+00:00",
+      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 61,
       "items": [
+        {
+          "title": "AI technology application and employee compensation: evidence from China",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Structural transformation in the formal and informal sectors: A decomposition approach",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "The evolution of sectoral greenhouse gas emissions: A complexity-based generative framework",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002092?dgcid=rss_sd_all",
@@ -968,26 +992,8 @@
           "feed_date": null
         },
         {
-          "title": "A macro-evolutionary model of carbon pricing and metals for the low-carbon transition",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002183?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
           "title": "Kuznets at 70_Preface",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Structural Transformation in the Formal and Informal Sectors: A Decomposition Approach",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002171?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "AI Technology Application and Employee Compensation: Evidence from China",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
