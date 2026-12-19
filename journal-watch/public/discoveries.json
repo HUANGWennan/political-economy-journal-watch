@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-18T13:55:52.122173Z",
-  "total_historical_articles": 566,
-  "new_this_run": 3,
+  "generated_utc": "2026-12-19T13:15:56.876826Z",
+  "total_historical_articles": 570,
+  "new_this_run": 4,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 0,
-    "New Political Economy": 1,
-    "Review of Political Economy": 2,
+    "International Review of Applied Economics": 2,
+    "New Political Economy": 2,
+    "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
@@ -37,17 +37,17 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 0
+      "new": 2
     },
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 2
     },
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "new": 2
+      "new": 0
     },
     {
       "journal": "Structural Change and Economic Dynamics",
@@ -57,6 +57,42 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "0d84378574840f68754bd56b",
+      "journal": "International Review of Applied Economics",
+      "title": "Perceived labour regulations as an obstacle and training of permanent employees: evidence from firms in India",
+      "doi": "10.1080/02692171.2026.2781188",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781188?af=R",
+      "feed_date": "2026-12-18T11:46:05Z",
+      "first_seen_utc": "2026-12-19T13:15:56.876826Z"
+    },
+    {
+      "id": "1589196a285358935fa0edd7",
+      "journal": "International Review of Applied Economics",
+      "title": "Beyond Ownership: Building Equity Accountability For Black Women In State Employee-Ownership Policy",
+      "doi": "10.1080/02692171.2026.2781189",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781189?af=R",
+      "feed_date": "2026-12-18T02:39:26Z",
+      "first_seen_utc": "2026-12-19T13:15:56.876826Z"
+    },
+    {
+      "id": "2294cc64300fe662d454c9ab",
+      "journal": "New Political Economy",
+      "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
+      "doi": "10.1080/13563467.2026.2780313",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780313?af=R",
+      "feed_date": "2026-12-18T02:32:11Z",
+      "first_seen_utc": "2026-12-19T13:15:56.876826Z"
+    },
+    {
+      "id": "84ca3fd712054f3c46e2c81b",
+      "journal": "New Political Economy",
+      "title": "The attention economy and economic beliefs: Father Coughlin’s economic discourse and the great depression",
+      "doi": "10.1080/13563467.2026.2778684",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2778684?af=R",
+      "feed_date": "2026-12-17T06:29:57Z",
+      "first_seen_utc": "2026-12-19T13:15:56.876826Z"
+    },
     {
       "id": "b8babbf5ff5e130bd2942f37",
       "journal": "New Political Economy",

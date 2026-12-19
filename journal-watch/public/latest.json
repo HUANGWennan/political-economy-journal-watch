@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-18T13:55:52.122173+00:00",
+  "generated_utc": "2026-12-19T13:15:56.876826+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -790,14 +790,32 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 62,
-      "latest_feed_date": "2026-11-20T02:09:11Z",
-      "possibly_stale": true,
+      "items_count": 64,
+      "latest_feed_date": "2026-12-18T11:46:05Z",
+      "possibly_stale": false,
       "items": [
+        {
+          "title": "Perceived labour regulations as an obstacle and training of permanent employees: evidence from firms in India",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781188?af=R",
+          "identifier": "doi:10.1080/02692171.2026.2781188",
+          "doi": "10.1080/02692171.2026.2781188",
+          "feed_date": "2026-12-18T11:46:05Z",
+          "raw_date": "2026-12-18T11:46:05Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Beyond Ownership: Building Equity Accountability For Black Women In State Employee-Ownership Policy",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781189?af=R",
+          "identifier": "doi:10.1080/02692171.2026.2781189",
+          "doi": "10.1080/02692171.2026.2781189",
+          "feed_date": "2026-12-18T02:39:26Z",
+          "raw_date": "2026-12-18T02:39:26Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
@@ -1361,14 +1379,32 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 106,
-      "latest_feed_date": "2026-12-16T02:21:15Z",
+      "items_count": 108,
+      "latest_feed_date": "2026-12-18T02:32:11Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780313?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2780313",
+          "doi": "10.1080/13563467.2026.2780313",
+          "feed_date": "2026-12-18T02:32:11Z",
+          "raw_date": "2026-12-18T02:32:11Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "The attention economy and economic beliefs: Father Coughlin’s economic discourse and the great depression",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2778684?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2778684",
+          "doi": "10.1080/13563467.2026.2778684",
+          "feed_date": "2026-12-17T06:29:57Z",
+          "raw_date": "2026-12-17T06:29:57Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2773450?af=R",
@@ -2328,7 +2364,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3853,7 +3889,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",

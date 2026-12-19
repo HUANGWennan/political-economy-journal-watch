@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-18T13:55:52.122173+00:00",
+  "generated_utc": "2026-12-19T13:15:56.876826+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -296,11 +296,23 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
-      "latest_feed_date": "2026-11-20T02:09:11Z",
-      "possibly_stale": true,
-      "total_feed_items": 62,
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "latest_feed_date": "2026-12-18T11:46:05Z",
+      "possibly_stale": false,
+      "total_feed_items": 64,
       "items": [
+        {
+          "title": "Perceived labour regulations as an obstacle and training of permanent employees: evidence from firms in India",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781188?af=R",
+          "doi": "10.1080/02692171.2026.2781188",
+          "feed_date": "2026-12-18T11:46:05Z"
+        },
+        {
+          "title": "Beyond Ownership: Building Equity Accountability For Black Women In State Employee-Ownership Policy",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781189?af=R",
+          "doi": "10.1080/02692171.2026.2781189",
+          "feed_date": "2026-12-18T02:39:26Z"
+        },
         {
           "title": "From comparative advantage to strategic resilience: the drivers and dynamics of deglobalization and regional restructuring",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2763418?af=R",
@@ -368,11 +380,23 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
-      "latest_feed_date": "2026-12-16T02:21:15Z",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "latest_feed_date": "2026-12-18T02:32:11Z",
       "possibly_stale": false,
-      "total_feed_items": 106,
+      "total_feed_items": 108,
       "items": [
+        {
+          "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780313?af=R",
+          "doi": "10.1080/13563467.2026.2780313",
+          "feed_date": "2026-12-18T02:32:11Z"
+        },
+        {
+          "title": "The attention economy and economic beliefs: Father Coughlin’s economic discourse and the great depression",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2778684?af=R",
+          "doi": "10.1080/13563467.2026.2778684",
+          "feed_date": "2026-12-17T06:29:57Z"
+        },
         {
           "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2773450?af=R",
@@ -590,7 +614,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -842,7 +866,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-18T13:55:52.122173+00:00",
+      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 61,
