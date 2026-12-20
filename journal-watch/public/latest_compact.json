@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-19T13:15:56.876826+00:00",
+  "generated_utc": "2026-12-20T13:22:51.069679+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -296,7 +296,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-12-18T11:46:05Z",
       "possibly_stale": false,
       "total_feed_items": 64,
@@ -380,11 +380,17 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
-      "latest_feed_date": "2026-12-18T02:32:11Z",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "latest_feed_date": "2026-12-19T12:27:52Z",
       "possibly_stale": false,
-      "total_feed_items": 108,
+      "total_feed_items": 109,
       "items": [
+        {
+          "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780312?af=R",
+          "doi": "10.1080/13563467.2026.2780312",
+          "feed_date": "2026-12-19T12:27:52Z"
+        },
         {
           "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780313?af=R",
@@ -614,7 +620,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -866,11 +872,29 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 61,
       "items": [
+        {
+          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Kuznets at 70_Preface",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
+          "title": "Impacts of public-private international sustainable finance on achieving global climate goals through innovation and technology diffusion",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001694?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "AI technology application and employee compensation: evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
@@ -1004,20 +1028,8 @@
           "feed_date": null
         },
         {
-          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
           "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Kuznets at 70_Preface",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
@@ -1102,12 +1114,6 @@
         {
           "title": "Labor agglomeration and low-carbon transition: Evidence from China’s city cluster development strategies",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600175X?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "The great bifurcation: Tradability, structural change, and the future of U.S. productivity",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001645?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }

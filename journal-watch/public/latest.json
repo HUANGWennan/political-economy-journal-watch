@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-19T13:15:56.876826+00:00",
+  "generated_utc": "2026-12-20T13:22:51.069679+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -790,7 +790,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1379,14 +1379,23 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 108,
-      "latest_feed_date": "2026-12-18T02:32:11Z",
+      "items_count": 109,
+      "latest_feed_date": "2026-12-19T12:27:52Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780312?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2780312",
+          "doi": "10.1080/13563467.2026.2780312",
+          "feed_date": "2026-12-19T12:27:52Z",
+          "raw_date": "2026-12-19T12:27:52Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780313?af=R",
@@ -2364,7 +2373,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3889,7 +3898,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-19T13:15:56.876826+00:00",
+      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
@@ -3897,6 +3906,33 @@
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
+        {
+          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Jorge Thompson Araujo, João Gabriel Araujo, Joanilio Rodolpho Teixeira</p>"
+        },
+        {
+          "title": "Kuznets at 70_Preface",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): James K. Galbraith, Ravi Kanbur, Kunal Sen, Andy Sumner</p>"
+        },
+        {
+          "title": "Impacts of public-private international sustainable finance on achieving global climate goals through innovation and technology diffusion",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001694?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001694",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): L. Schreiner, R. Madlener</p>"
+        },
         {
           "title": "AI technology application and employee compensation: evidence from China",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002122?dgcid=rss_sd_all",
@@ -4096,15 +4132,6 @@
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
         },
         {
-          "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 16 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Jorge Thompson Araujo, João Gabriel de Araujo Oliveira, Joanilio Rodolpho Teixeira</p>"
-        },
-        {
           "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
           "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201",
@@ -4112,15 +4139,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: Available online 15 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Andrea Carrera, Ángel Valarezo, Cipriano Quirós</p>"
-        },
-        {
-          "title": "Kuznets at 70_Preface",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X2600216X",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Ravi R. Kanbur</p>"
         },
         {
           "title": "Digital innovation and NextGenerationEU: Spatial patterns in Italian local government performance",
@@ -4436,15 +4454,6 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 81</p><p>Author(s): </p>"
-        },
-        {
-          "title": "Impacts of Public-Private International Sustainable Finance on Achieving Global Climate Goals Through Innovation and Technology Diffusion",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001694?dgcid=rss_sd_all",
-          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26001694",
-          "doi": null,
-          "feed_date": null,
-          "raw_date": "",
-          "summary_excerpt": "<p>Publication date: Available online 26 September 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Lena Schreiner, Reinhard Madlener</p>"
         }
       ]
     }
