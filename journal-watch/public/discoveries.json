@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-20T13:22:51.069679Z",
+  "generated_utc": "2026-12-21T16:54:04.623646Z",
   "total_historical_articles": 571,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
-    "New Political Economy": 1,
+    "New Political Economy": 0,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
   },
@@ -42,7 +42,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "Review of Political Economy",
@@ -213,7 +213,7 @@
     {
       "id": "ee90a893be366958ffd82e73",
       "journal": "Structural Change and Economic Dynamics",
-      "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
+      "title": "Structural determinants of greenhouse gas emissions in Latin America: global value chains, structural transformation, and natural capital",
       "doi": null,
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
       "feed_date": null,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-20T13:22:51.069679+00:00",
+  "generated_utc": "2026-12-21T16:54:04.623646+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-12-11T08:01:01Z",
       "possibly_stale": false,
       "total_feed_items": 24,
@@ -296,7 +296,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-12-18T11:46:05Z",
       "possibly_stale": false,
       "total_feed_items": 64,
@@ -380,7 +380,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-12-19T12:27:52Z",
       "possibly_stale": false,
       "total_feed_items": 109,
@@ -620,7 +620,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -872,11 +872,17 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-20T13:22:51.069679+00:00",
+      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 61,
       "items": [
+        {
+          "title": "Structural determinants of greenhouse gas emissions in Latin America: global value chains, structural transformation, and natural capital",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "Tax Policies and the Trade-off between Output Growth and the Share of Wages in National Income from a Cantabrigian Perspective",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002213?dgcid=rss_sd_all",
@@ -1024,12 +1030,6 @@
         {
           "title": "Beyond gravity: Geopolitics and multilayer network dependence in global edible oil trade",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001876?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Structural determinants of greenhouse gas emissions in Latin America: Global value-chains, structural transformation, and natural capital",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },
