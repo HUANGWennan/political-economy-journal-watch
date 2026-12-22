@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-21T16:54:04.623646+00:00",
+  "generated_utc": "2026-12-22T15:01:20.016707+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,14 +561,23 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 24,
-      "latest_feed_date": "2026-12-11T08:01:01Z",
+      "items_count": 25,
+      "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Neither Trump nor NAFTA: The Promise of Heterodox Trade Economics",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770189?af=R",
+          "identifier": "doi:10.1080/08911916.2026.2770189",
+          "doi": "10.1080/08911916.2026.2770189",
+          "feed_date": "2026-12-22T07:51:13Z",
+          "raw_date": "2026-12-22T07:51:13Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Mini-Symposium on the Trump Tariffs: An Introductory Note",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770190?af=R",
@@ -790,14 +799,23 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 64,
-      "latest_feed_date": "2026-12-18T11:46:05Z",
+      "items_count": 65,
+      "latest_feed_date": "2026-12-21T04:17:26Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Unemployment as contagion: a Post-Keynesian approach to recession epidemics",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781202?af=R",
+          "identifier": "doi:10.1080/02692171.2026.2781202",
+          "doi": "10.1080/02692171.2026.2781202",
+          "feed_date": "2026-12-21T04:17:26Z",
+          "raw_date": "2026-12-21T04:17:26Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Perceived labour regulations as an obstacle and training of permanent employees: evidence from firms in India",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781188?af=R",
@@ -1379,7 +1397,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2373,7 +2391,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3898,7 +3916,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-21T16:54:04.623646+00:00",
+      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",

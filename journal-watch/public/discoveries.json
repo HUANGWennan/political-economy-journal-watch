@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-21T16:54:04.623646Z",
-  "total_historical_articles": 571,
-  "new_this_run": 0,
+  "generated_utc": "2026-12-22T15:01:20.016707Z",
+  "total_historical_articles": 573,
+  "new_this_run": 2,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
-    "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 0,
+    "International Journal of Political Economy": 1,
+    "International Review of Applied Economics": 1,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
@@ -32,12 +32,12 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "New Political Economy",
@@ -57,6 +57,24 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "d41f2427b8f0030d275071fc",
+      "journal": "International Journal of Political Economy",
+      "title": "Neither Trump nor NAFTA: The Promise of Heterodox Trade Economics",
+      "doi": "10.1080/08911916.2026.2770189",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2770189?af=R",
+      "feed_date": "2026-12-22T07:51:13Z",
+      "first_seen_utc": "2026-12-22T15:01:20.016707Z"
+    },
+    {
+      "id": "72e8ec0b78f186a72c7da077",
+      "journal": "International Review of Applied Economics",
+      "title": "Unemployment as contagion: a Post-Keynesian approach to recession epidemics",
+      "doi": "10.1080/02692171.2026.2781202",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781202?af=R",
+      "feed_date": "2026-12-21T04:17:26Z",
+      "first_seen_utc": "2026-12-22T15:01:20.016707Z"
+    },
     {
       "id": "c87120cd80e4c007f8ca3852",
       "journal": "New Political Economy",
