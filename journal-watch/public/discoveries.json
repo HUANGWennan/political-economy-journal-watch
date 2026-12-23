@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-22T15:01:20.016707Z",
-  "total_historical_articles": 573,
+  "generated_utc": "2026-12-23T14:55:19.906624Z",
+  "total_historical_articles": 575,
   "new_this_run": 2,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
-    "International Journal of Political Economy": 1,
+    "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 1,
-    "New Political Economy": 0,
+    "New Political Economy": 1,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
   },
@@ -32,7 +32,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "International Review of Applied Economics",
@@ -42,7 +42,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "Review of Political Economy",
@@ -57,6 +57,24 @@
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "9ac9ab43fd4d12e055dff9e0",
+      "journal": "International Review of Applied Economics",
+      "title": "Growth should be inclusive and companies transparent",
+      "doi": "10.1080/02692171.2026.2780401",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2780401?af=R",
+      "feed_date": "2026-12-23T08:28:52Z",
+      "first_seen_utc": "2026-12-23T14:55:19.906624Z"
+    },
+    {
+      "id": "21c5923c17a2bde4b825ab7f",
+      "journal": "New Political Economy",
+      "title": "Asset populism and balance-sheet dependence: housing, debt, and authoritarian resilience in Turkey",
+      "doi": "10.1080/13563467.2026.2781967",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2781967?af=R",
+      "feed_date": "2026-12-22T03:52:18Z",
+      "first_seen_utc": "2026-12-23T14:55:19.906624Z"
+    },
     {
       "id": "d41f2427b8f0030d275071fc",
       "journal": "International Journal of Political Economy",

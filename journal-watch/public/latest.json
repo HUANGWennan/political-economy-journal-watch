@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-22T15:01:20.016707+00:00",
+  "generated_utc": "2026-12-23T14:55:19.906624+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -799,14 +799,23 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 65,
-      "latest_feed_date": "2026-12-21T04:17:26Z",
+      "items_count": 43,
+      "latest_feed_date": "2026-12-23T08:28:52Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Growth should be inclusive and companies transparent",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2780401?af=R",
+          "identifier": "doi:10.1080/02692171.2026.2780401",
+          "doi": "10.1080/02692171.2026.2780401",
+          "feed_date": "2026-12-23T08:28:52Z",
+          "raw_date": "2026-12-23T08:28:52Z",
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 1-2<br/>. <br/>"
+        },
         {
           "title": "Unemployment as contagion: a Post-Keynesian approach to recession epidemics",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781202?af=R",
@@ -851,15 +860,6 @@
           "feed_date": "2026-11-02T01:57:31Z",
           "raw_date": "2026-11-02T01:57:31Z",
           "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Employee ownership and profit sharing: challenging management and business school models",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2743261",
-          "doi": "10.1080/02692171.2026.2743261",
-          "feed_date": "2026-10-23T08:24:31Z",
-          "raw_date": "2026-10-23T08:24:31Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
         },
         {
           "title": "Political instability, climate stress, and migration flows in the Mediterranean: empirical evidence from panel data (2010–2025)",
@@ -970,15 +970,6 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Healthcare worker cooperatives: organizational variation and institutional constraints",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2662637?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2662637",
-          "doi": "10.1080/02692171.2026.2662637",
-          "feed_date": "2026-06-25T03:49:01Z",
-          "raw_date": "2026-06-25T03:49:01Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Economic impacts of COVID-19 in China, Taiwan, and Japan",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2688795?af=R",
           "identifier": "doi:10.1080/02692171.2026.2688795",
@@ -986,15 +977,6 @@
           "feed_date": "2026-06-18T03:36:57Z",
           "raw_date": "2026-06-18T03:36:57Z",
           "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Exploring informal institutional contexts of employee ownership prevalence: a legitimacy–enablement framework of organizational forms",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2680311?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2680311",
-          "doi": "10.1080/02692171.2026.2680311",
-          "feed_date": "2026-06-02T06:41:22Z",
-          "raw_date": "2026-06-02T06:41:22Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
         },
         {
           "title": "ESG, firm quality and stock returns: the Asian evidence",
@@ -1042,15 +1024,6 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Opportunities in employee ownership research",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2651865?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2651865",
-          "doi": "10.1080/02692171.2026.2651865",
-          "feed_date": "2026-04-06T06:43:47Z",
-          "raw_date": "2026-04-06T06:43:47Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Post-Keynesian demand-following and Neoclassical supply-leading hypotheses in relation to financialisation on Microfinance Banks in Sub-Saharan Africa",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2652519?af=R",
           "identifier": "doi:10.1080/02692171.2026.2652519",
@@ -1078,15 +1051,6 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Exploring the development and valuation of human capital using principles of learning management: lessons gained from employee ownership",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2649484?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2649484",
-          "doi": "10.1080/02692171.2026.2649484",
-          "feed_date": "2026-03-21T09:30:28Z",
-          "raw_date": "2026-03-21T09:30:28Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Wage shares and demand regimes in Central America: an empirical analysis for Costa Rica, El Salvador, Honduras, Nicaragua, and Panama, 1970–2016",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624625?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624625",
@@ -1094,24 +1058,6 @@
           "feed_date": "2026-03-17T12:23:04Z",
           "raw_date": "2026-03-17T12:23:04Z",
           "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Circular and Bio Economy Barriers and Drivers in Worker Cooperatives",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634171?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2634171",
-          "doi": "10.1080/02692171.2026.2634171",
-          "feed_date": "2026-03-08T06:37:07Z",
-          "raw_date": "2026-03-08T06:37:07Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Impact of demographic characteristics on the perception of stewardship in employee-owned companies",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2636146?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2636146",
-          "doi": "10.1080/02692171.2026.2636146",
-          "feed_date": "2026-02-27T11:41:11Z",
-          "raw_date": "2026-02-27T11:41:11Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
         },
         {
           "title": "Outsourcing and the globalization of exploitation: declining labor shares in manufacturing global value chains",
@@ -1132,69 +1078,6 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Corporate Financial Literacy as an organizational capability in worker cooperatives: evidence from MONDRAGON",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631783?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2631783",
-          "doi": "10.1080/02692171.2026.2631783",
-          "feed_date": "2026-02-20T08:49:22Z",
-          "raw_date": "2026-02-20T08:49:22Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "‘Mondragon making sense’ or how cooperative training programs can contribute to strengthening cooperative identity",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2634177?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2634177",
-          "doi": "10.1080/02692171.2026.2634177",
-          "feed_date": "2026-02-19T05:24:42Z",
-          "raw_date": "2026-02-19T05:24:42Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Trust, voice, and ownership: why ESOP firms may be better positioned for AI adoption",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2631080?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2631080",
-          "doi": "10.1080/02692171.2026.2631080",
-          "feed_date": "2026-02-16T09:03:45Z",
-          "raw_date": "2026-02-16T09:03:45Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Employee ownership and employee attitudes: a study of participation in problem solving as a mediator with US-based 100% ESOP firms",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2629835?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2629835",
-          "doi": "10.1080/02692171.2026.2629835",
-          "feed_date": "2026-02-13T08:26:52Z",
-          "raw_date": "2026-02-13T08:26:52Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Do group incentives enhance coworker helping? An experimental evaluation",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624633?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2624633",
-          "doi": "10.1080/02692171.2026.2624633",
-          "feed_date": "2026-02-07T05:16:37Z",
-          "raw_date": "2026-02-07T05:16:37Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "The productivity effects of employee ownership, profit sharing and worker representation on boards",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2623156?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2623156",
-          "doi": "10.1080/02692171.2026.2623156",
-          "feed_date": "2026-02-06T10:29:13Z",
-          "raw_date": "2026-02-06T10:29:13Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Employee ownership as an institutional problem of adoption, diffusion, and learning",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624627?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2624627",
-          "doi": "10.1080/02692171.2026.2624627",
-          "feed_date": "2026-02-03T08:47:31Z",
-          "raw_date": "2026-02-03T08:47:31Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Employment retention and recovery during the COVID-19 pandemic: insights from urban labour force panel data in India",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2624630?af=R",
           "identifier": "doi:10.1080/02692171.2026.2624630",
@@ -1202,60 +1085,6 @@
           "feed_date": "2026-02-03T02:08:59Z",
           "raw_date": "2026-02-03T02:08:59Z",
           "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "The economics and finance of dividend-based labour remuneration and tradable shares in worker cooperatives",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622370?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2622370",
-          "doi": "10.1080/02692171.2026.2622370",
-          "feed_date": "2026-02-02T01:19:30Z",
-          "raw_date": "2026-02-02T01:19:30Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Employee profit-sharing in not-for-profits using the employee ownership trust to facilitate employees sharing part of not-for-profit organisations’ surpluses",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622366?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2622366",
-          "doi": "10.1080/02692171.2026.2622366",
-          "feed_date": "2026-01-31T02:40:55Z",
-          "raw_date": "2026-01-31T02:40:55Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Shared capitalism and internal control: a conceptual framework for understanding how employee ownership shapes control systems",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2622362?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2622362",
-          "doi": "10.1080/02692171.2026.2622362",
-          "feed_date": "2026-01-31T02:14:55Z",
-          "raw_date": "2026-01-31T02:14:55Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "The EO Mindset: a behavioural model for Employee ownership",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619601?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2619601",
-          "doi": "10.1080/02692171.2026.2619601",
-          "feed_date": "2026-01-30T04:18:11Z",
-          "raw_date": "2026-01-30T04:18:11Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "The social construction of talent in employee-owned organisations: evidence from the MONDRAGON cooperative group",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2619167?af=R",
-          "identifier": "doi:10.1080/02692171.2026.2619167",
-          "doi": "10.1080/02692171.2026.2619167",
-          "feed_date": "2026-01-22T01:06:37Z",
-          "raw_date": "2026-01-22T01:06:37Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Beyond capitalism: cooperativism as a systemic alternative towards economic democracy",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2602519?af=R",
-          "identifier": "doi:10.1080/02692171.2025.2602519",
-          "doi": "10.1080/02692171.2025.2602519",
-          "feed_date": "2025-12-24T09:03:56Z",
-          "raw_date": "2025-12-24T09:03:56Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
         },
         {
           "title": "Gender inequality amidst economic growth: Empirical insights from India",
@@ -1267,31 +1096,13 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Decency and employee ownership",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590463?af=R",
-          "identifier": "doi:10.1080/02692171.2025.2590463",
-          "doi": "10.1080/02692171.2025.2590463",
-          "feed_date": "2025-12-09T05:00:39Z",
-          "raw_date": "2025-12-09T05:00:39Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
-          "title": "Why ‘fair market valuations’ are inappropirate for employee-owned firms and partnerships",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596104?af=R",
-          "identifier": "doi:10.1080/02692171.2025.2596104",
-          "doi": "10.1080/02692171.2025.2596104",
-          "feed_date": "2025-12-07T11:45:58Z",
-          "raw_date": "2025-12-07T11:45:58Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Linking informal economy and economic complexity: an empirical approach in Sub-Saharan Africa",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2590461?af=R",
           "identifier": "doi:10.1080/02692171.2025.2590461",
           "doi": "10.1080/02692171.2025.2590461",
           "feed_date": "2025-12-07T11:37:27Z",
           "raw_date": "2025-12-07T11:37:27Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 151-186<br/>. <br/>"
         },
         {
           "title": "An innovation-driven structural model of national economic growth: a longitudinal study using PLS-SEM on global data",
@@ -1312,22 +1123,13 @@
           "summary_excerpt": ". <br/>"
         },
         {
-          "title": "Investigating the impact of ownership dispersion on agency costs and economic performance in UK EOTs",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2596109?af=R",
-          "identifier": "doi:10.1080/02692171.2025.2596109",
-          "doi": "10.1080/02692171.2025.2596109",
-          "feed_date": "2025-11-30T03:16:02Z",
-          "raw_date": "2025-11-30T03:16:02Z",
-          "summary_excerpt": "Volume 40, Issue 5-6, July - September - November 2026<br/>. <br/>"
-        },
-        {
           "title": "Dual impact of financialization on total factor productivity: empirical evidence from South Korean non-financial firms (1994–2022)",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2025.2593895?af=R",
           "identifier": "doi:10.1080/02692171.2025.2593895",
           "doi": "10.1080/02692171.2025.2593895",
           "feed_date": "2025-11-26T03:20:54Z",
           "raw_date": "2025-11-26T03:20:54Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 135-150<br/>. <br/>"
         },
         {
           "title": "Energy poverty and premature deindustrialization: evidence from middle-income countries",
@@ -1345,7 +1147,7 @@
           "doi": "10.1080/02692171.2025.2568372",
           "feed_date": "2025-10-23T02:14:37Z",
           "raw_date": "2025-10-23T02:14:37Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 68-94<br/>. <br/>"
         },
         {
           "title": "VAT dependence, poverty and global export performance: an Optimal Taxation Theory approach in lower-middle-income economies",
@@ -1354,7 +1156,7 @@
           "doi": "10.1080/02692171.2025.2573370",
           "feed_date": "2025-10-14T05:15:13Z",
           "raw_date": "2025-10-14T05:15:13Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 115-134<br/>. <br/>"
         },
         {
           "title": "Individualism and financial inclusion for females",
@@ -1363,7 +1165,7 @@
           "doi": "10.1080/02692171.2025.2568374",
           "feed_date": "2025-10-09T09:26:33Z",
           "raw_date": "2025-10-09T09:26:33Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 95-114<br/>. <br/>"
         },
         {
           "title": "Gender Inequality as a predictor of Hunger: Evidence from a cross-country analysis",
@@ -1372,7 +1174,7 @@
           "doi": "10.1080/02692171.2025.2568371",
           "feed_date": "2025-10-06T10:56:58Z",
           "raw_date": "2025-10-06T10:56:58Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 3-23<br/>. <br/>"
         },
         {
           "title": "The relationship between corporate performance and ESG disclosure and performance: evidence from G20 countries",
@@ -1381,7 +1183,7 @@
           "doi": "10.1080/02692171.2025.2531756",
           "feed_date": "2025-07-11T05:00:37Z",
           "raw_date": "2025-07-11T05:00:37Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 24-44<br/>. <br/>"
         },
         {
           "title": "Local fiscal fragility, state capacity, and mortality rates during the COVID-19 pandemic: evidence from Brazilian municipalities",
@@ -1390,21 +1192,30 @@
           "doi": "10.1080/02692171.2025.2531754",
           "feed_date": "2025-07-10T03:04:05Z",
           "raw_date": "2025-07-10T03:04:05Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 41, Issue 1, January 2027, Page 45-67<br/>. <br/>"
         }
       ]
     },
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 109,
-      "latest_feed_date": "2026-12-19T12:27:52Z",
+      "items_count": 110,
+      "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "Asset populism and balance-sheet dependence: housing, debt, and authoritarian resilience in Turkey",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2781967?af=R",
+          "identifier": "doi:10.1080/13563467.2026.2781967",
+          "doi": "10.1080/13563467.2026.2781967",
+          "feed_date": "2026-12-22T03:52:18Z",
+          "raw_date": "2026-12-22T03:52:18Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780312?af=R",
@@ -2391,7 +2202,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3916,7 +3727,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",

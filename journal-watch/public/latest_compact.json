@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-22T15:01:20.016707+00:00",
+  "generated_utc": "2026-12-23T14:55:19.906624+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": false,
       "total_feed_items": 29,
@@ -158,7 +158,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "total_feed_items": 25,
@@ -302,11 +302,17 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
-      "latest_feed_date": "2026-12-21T04:17:26Z",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
+      "latest_feed_date": "2026-12-23T08:28:52Z",
       "possibly_stale": false,
-      "total_feed_items": 65,
+      "total_feed_items": 43,
       "items": [
+        {
+          "title": "Growth should be inclusive and companies transparent",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2780401?af=R",
+          "doi": "10.1080/02692171.2026.2780401",
+          "feed_date": "2026-12-23T08:28:52Z"
+        },
         {
           "title": "Unemployment as contagion: a Post-Keynesian approach to recession epidemics",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781202?af=R",
@@ -336,12 +342,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2756933?af=R",
           "doi": "10.1080/02692171.2026.2756933",
           "feed_date": "2026-11-02T01:57:31Z"
-        },
-        {
-          "title": "Employee ownership and profit sharing: challenging management and business school models",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2743261?af=R",
-          "doi": "10.1080/02692171.2026.2743261",
-          "feed_date": "2026-10-23T08:24:31Z"
         },
         {
           "title": "Political instability, climate stress, and migration flows in the Mediterranean: empirical evidence from panel data (2010–2025)",
@@ -392,11 +392,17 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
-      "latest_feed_date": "2026-12-19T12:27:52Z",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
+      "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
-      "total_feed_items": 109,
+      "total_feed_items": 110,
       "items": [
+        {
+          "title": "Asset populism and balance-sheet dependence: housing, debt, and authoritarian resilience in Turkey",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2781967?af=R",
+          "doi": "10.1080/13563467.2026.2781967",
+          "feed_date": "2026-12-22T03:52:18Z"
+        },
         {
           "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2780312?af=R",
@@ -626,7 +632,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -878,7 +884,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-22T15:01:20.016707+00:00",
+      "checked_utc": "2026-12-23T14:55:19.906624+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 61,
