@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-23T14:55:19.906624Z",
+  "generated_utc": "2026-12-24T14:52:48.364730Z",
   "total_historical_articles": 575,
-  "new_this_run": 2,
+  "new_this_run": 0,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 1,
-    "New Political Economy": 1,
+    "International Review of Applied Economics": 0,
+    "New Political Economy": 0,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
   },
@@ -37,12 +37,12 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "Review of Political Economy",
