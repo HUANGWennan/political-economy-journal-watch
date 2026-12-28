@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-27T14:36:48.570891+00:00",
+  "generated_utc": "2026-12-28T17:52:26.240917+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,9 +86,9 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
-      "possibly_stale": false,
+      "possibly_stale": true,
       "total_feed_items": 29,
       "items": [
         {
@@ -132,18 +132,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2733549?af=R",
           "doi": "10.1080/09535314.2026.2733549",
           "feed_date": "2026-10-06T11:11:00Z"
-        },
-        {
-          "title": "When disasters travel: Europe’s hidden exposure to remote climate-related risks. Integrating computable general equilibrium and natural disaster risk models",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2726751?af=R",
-          "doi": "10.1080/09535314.2026.2726751",
-          "feed_date": "2026-09-29T12:49:47Z"
-        },
-        {
-          "title": "The effect of trade capacity constraints on disaster impacts: extending the Multi-Regional Impact Assessment (MRIA) model",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2728049?af=R",
-          "doi": "10.1080/09535314.2026.2728049",
-          "feed_date": "2026-09-29T08:18:31Z"
         }
       ],
       "filtered_or_capped": false,
@@ -152,7 +140,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "total_feed_items": 25,
@@ -282,12 +270,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2739371?af=R",
           "doi": "10.1080/08911916.2026.2739371",
           "feed_date": "2026-10-01T01:54:48Z"
-        },
-        {
-          "title": "Public Banks and the Ecological Transition: A Euro Proposal",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2733589?af=R",
-          "doi": "10.1080/08911916.2026.2733589",
-          "feed_date": "2026-09-29T12:10:50Z"
         }
       ],
       "filtered_or_capped": false,
@@ -296,7 +278,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-12-25T12:44:05Z",
       "possibly_stale": false,
       "total_feed_items": 45,
@@ -392,7 +374,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
       "total_feed_items": 110,
@@ -608,7 +590,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -860,7 +842,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 63,

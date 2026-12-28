@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-27T14:36:48.570891+00:00",
+  "generated_utc": "2026-12-28T17:52:26.240917+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,13 +287,13 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
       "items_count": 29,
       "latest_feed_date": "2026-12-13T04:40:01Z",
-      "possibly_stale": false,
+      "possibly_stale": true,
       "items": [
         {
           "title": "Who ‘produces’ the tax component of GDP? A cross-country assessment with old and new estimation methods",
@@ -561,7 +561,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -799,7 +799,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1217,7 +1217,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2220,7 +2220,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3745,7 +3745,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-27T14:36:48.570891+00:00",
+      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",

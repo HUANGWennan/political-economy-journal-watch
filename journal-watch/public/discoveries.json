@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-27T14:36:48.570891Z",
+  "generated_utc": "2026-12-28T17:52:26.240917Z",
   "total_historical_articles": 579,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 1,
+    "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
@@ -37,7 +37,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "New Political Economy",
@@ -956,42 +956,6 @@
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001918?dgcid=rss_sd_all",
       "feed_date": null,
       "first_seen_utc": "2026-11-14T14:11:11.121408Z"
-    },
-    {
-      "id": "8a88731acd0d569fde56400f",
-      "journal": "New Political Economy",
-      "title": "After mass politics: the logic of structural crisis in contemporary capitalism",
-      "doi": "10.1080/13563467.2026.2761463",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2761463?af=R",
-      "feed_date": "2026-11-12T07:17:52Z",
-      "first_seen_utc": "2026-11-13T15:25:38.727365Z"
-    },
-    {
-      "id": "2022eaf92d8802924b7df28b",
-      "journal": "International Journal of Political Economy",
-      "title": "Sub-Regional Development Banks in Sub-Saharan Africa: Exploring New Forms of Capitalization and Leveraging",
-      "doi": "10.1080/08911916.2026.2751998",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2751998?af=R",
-      "feed_date": "2026-11-12T02:34:50Z",
-      "first_seen_utc": "2026-11-12T15:59:56.760615Z"
-    },
-    {
-      "id": "89e0f8f81313b898ee8c6b9d",
-      "journal": "Review of Political Economy",
-      "title": "Growth models and structural change: regional varieties and socioeconomic impacts",
-      "doi": "10.1080/09538259.2026.2759152",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2759152?af=R",
-      "feed_date": "2026-11-11T04:25:55Z",
-      "first_seen_utc": "2026-11-12T15:59:56.760615Z"
-    },
-    {
-      "id": "cd215ccc6b45d7e7f991557e",
-      "journal": "Review of Political Economy",
-      "title": "The End (and Re-emergence) of Laissez Faire",
-      "doi": "10.1080/09538259.2026.2742995",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/09538259.2026.2742995?af=R",
-      "feed_date": "2026-11-11T04:25:11Z",
-      "first_seen_utc": "2026-11-12T15:59:56.760615Z"
     }
   ],
   "note": "Observed in RSS; verify publisher first-online dates and deduplicate against previous ChatGPT reports."
