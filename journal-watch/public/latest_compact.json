@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T17:52:26.240917+00:00",
+  "generated_utc": "2026-12-29T15:48:45.946405+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-12-13T04:40:01Z",
       "possibly_stale": true,
       "total_feed_items": 29,
@@ -140,7 +140,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "total_feed_items": 25,
@@ -278,7 +278,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-12-25T12:44:05Z",
       "possibly_stale": false,
       "total_feed_items": 45,
@@ -374,7 +374,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
       "total_feed_items": 110,
@@ -570,18 +570,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737132?af=R",
           "doi": "10.1080/13563467.2026.2737132",
           "feed_date": "2026-10-01T09:38:13Z"
-        },
-        {
-          "title": "From Pontes to Appia, but not to an Agorá: strategic hedging and infrastructural geoeconomics in the ECB's wCBDC initiative",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737133?af=R",
-          "doi": "10.1080/13563467.2026.2737133",
-          "feed_date": "2026-09-30T05:01:44Z"
-        },
-        {
-          "title": "Disrupting global money? The geopolitics of cross-border payment systems based on CBDCs",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737138?af=R",
-          "doi": "10.1080/13563467.2026.2737138",
-          "feed_date": "2026-09-30T02:41:49Z"
         }
       ],
       "filtered_or_capped": false,
@@ -590,7 +578,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -842,11 +830,17 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-28T17:52:26.240917+00:00",
+      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 63,
       "items": [
+        {
+          "title": "Time regimes and ecological externalities",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002195?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
         {
           "title": "Structural determinants of greenhouse gas emissions in Latin America: global value chains, structural transformation, and natural capital",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all",
@@ -1000,12 +994,6 @@
         {
           "title": "Beyond gravity: Geopolitics and multilayer network dependence in global edible oil trade",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001876?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "Time regimes and ecological externalities",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002195?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         },

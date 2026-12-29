@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-28T17:52:26.240917Z",
+  "generated_utc": "2026-12-29T15:48:45.946405Z",
   "total_historical_articles": 579,
   "new_this_run": 0,
   "new_by_journal": {
@@ -938,24 +938,6 @@
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001931?dgcid=rss_sd_all",
       "feed_date": null,
       "first_seen_utc": "2026-11-15T14:46:44.707263Z"
-    },
-    {
-      "id": "f171623421ca6595f0cfaf8f",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "The income effects of currency devaluation: Franc zone economies and their post-devaluation performance in the global hierarchy",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001888?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-14T14:11:11.121408Z"
-    },
-    {
-      "id": "a595024aac625e97cd6cadb1",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "Does vertical common ownership affect credit spreads of upstream and downstream firms?",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001918?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-14T14:11:11.121408Z"
     }
   ],
   "note": "Observed in RSS; verify publisher first-online dates and deduplicate against previous ChatGPT reports."
