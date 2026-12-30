@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T15:48:45.946405+00:00",
+  "generated_utc": "2026-12-30T15:13:56.197876+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,14 +287,32 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 29,
-      "latest_feed_date": "2026-12-13T04:40:01Z",
-      "possibly_stale": true,
+      "items_count": 31,
+      "latest_feed_date": "2026-12-30T08:53:09Z",
+      "possibly_stale": false,
       "items": [
+        {
+          "title": "Revising Leontief’s 1919 and 1929 input–output tables",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2780034?af=R",
+          "identifier": "doi:10.1080/09535314.2026.2780034",
+          "doi": "10.1080/09535314.2026.2780034",
+          "feed_date": "2026-12-30T08:53:09Z",
+          "raw_date": "2026-12-30T08:53:09Z",
+          "summary_excerpt": ". <br/>"
+        },
+        {
+          "title": "Stabilizing CES estimates: a bootstrap aggregation approach using Norwegian industry data",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2764679?af=R",
+          "identifier": "doi:10.1080/09535314.2026.2764679",
+          "doi": "10.1080/09535314.2026.2764679",
+          "feed_date": "2026-12-29T11:44:43Z",
+          "raw_date": "2026-12-29T11:44:43Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Who ‘produces’ the tax component of GDP? A cross-country assessment with old and new estimation methods",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2746610?af=R",
@@ -561,7 +579,7 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -799,7 +817,7 @@
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -1217,7 +1235,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2220,7 +2238,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3745,11 +3763,11 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",
-      "items_count": 63,
+      "items_count": 64,
       "latest_feed_date": null,
       "possibly_stale": true,
       "items": [
@@ -3995,6 +4013,15 @@
           "feed_date": null,
           "raw_date": "",
           "summary_excerpt": "<p>Publication date: January 2027</p><p><b>Source:</b> Structural Change and Economic Dynamics, Volume 82</p><p>Author(s): Susmitha Kalli, Munisamy Gopinath</p>"
+        },
+        {
+          "title": "Hands tied. Are some institutional arrangements more counter-cyclical?",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002249?dgcid=rss_sd_all",
+          "identifier": "https://www.sciencedirect.com/science/article/pii/S0954349X26002249",
+          "doi": null,
+          "feed_date": null,
+          "raw_date": "",
+          "summary_excerpt": "<p>Publication date: Available online 29 December 2026</p><p><b>Source:</b> Structural Change and Economic Dynamics</p><p>Author(s): Jeremiah Nollenberger</p>"
         },
         {
           "title": "Road Expansion, Urban Structure, and Welfare: A Spatial Equilibrium Analysis",

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T15:48:45.946405Z",
-  "total_historical_articles": 579,
-  "new_this_run": 0,
+  "generated_utc": "2026-12-30T15:13:56.197876Z",
+  "total_historical_articles": 582,
+  "new_this_run": 3,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 0,
+    "Economic Systems Research": 2,
     "International Journal of Political Economy": 0,
     "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 0
+    "Structural Change and Economic Dynamics": 1
   },
   "feeds": [
     {
@@ -27,7 +27,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 0
+      "new": 2
     },
     {
       "journal": "International Journal of Political Economy",
@@ -52,11 +52,38 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 0
+      "new": 1
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "7d302f1db5e5817377f731ff",
+      "journal": "Economic Systems Research",
+      "title": "Revising Leontief’s 1919 and 1929 input–output tables",
+      "doi": "10.1080/09535314.2026.2780034",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2780034?af=R",
+      "feed_date": "2026-12-30T08:53:09Z",
+      "first_seen_utc": "2026-12-30T15:13:56.197876Z"
+    },
+    {
+      "id": "8c2085e2db1869014e206a9e",
+      "journal": "Economic Systems Research",
+      "title": "Stabilizing CES estimates: a bootstrap aggregation approach using Norwegian industry data",
+      "doi": "10.1080/09535314.2026.2764679",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2764679?af=R",
+      "feed_date": "2026-12-29T11:44:43Z",
+      "first_seen_utc": "2026-12-30T15:13:56.197876Z"
+    },
+    {
+      "id": "b66e8d74d8c3f410e85b8091",
+      "journal": "Structural Change and Economic Dynamics",
+      "title": "Hands tied. Are some institutional arrangements more counter-cyclical?",
+      "doi": null,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002249?dgcid=rss_sd_all",
+      "feed_date": null,
+      "first_seen_utc": "2026-12-30T15:13:56.197876Z"
+    },
     {
       "id": "e879ada3e9d9c0b9389ad314",
       "journal": "International Review of Applied Economics",
@@ -902,42 +929,6 @@
       "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2751109?af=R",
       "feed_date": "2026-11-15T05:27:38Z",
       "first_seen_utc": "2026-11-16T17:04:11.861981Z"
-    },
-    {
-      "id": "fa4a54d66c8d17012b7da6cd",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "Digital knowledge and market power: A firm-level analysis based on complexity theory",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001943?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-15T14:46:44.707263Z"
-    },
-    {
-      "id": "c44954510d456dbcf6498f38",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "A tale of two transitions: Labor market adjustments to the green transition and technological change",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X2600189X?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-15T14:46:44.707263Z"
-    },
-    {
-      "id": "97af820f6bdae63e3cd1af19",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "Beyond gravity: Geopolitics and multilayer network dependence in global edible oil trade",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001876?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-15T14:46:44.707263Z"
-    },
-    {
-      "id": "761f6b400f09caad5e9cc293",
-      "journal": "Structural Change and Economic Dynamics",
-      "title": "Climate physical risk exposure and public finance vulnerability",
-      "doi": null,
-      "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001931?dgcid=rss_sd_all",
-      "feed_date": null,
-      "first_seen_utc": "2026-11-15T14:46:44.707263Z"
     }
   ],
   "note": "Observed in RSS; verify publisher first-online dates and deduplicate against previous ChatGPT reports."

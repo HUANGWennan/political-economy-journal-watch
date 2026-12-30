@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-29T15:48:45.946405+00:00",
+  "generated_utc": "2026-12-30T15:13:56.197876+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,11 +86,23 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
-      "latest_feed_date": "2026-12-13T04:40:01Z",
-      "possibly_stale": true,
-      "total_feed_items": 29,
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "latest_feed_date": "2026-12-30T08:53:09Z",
+      "possibly_stale": false,
+      "total_feed_items": 31,
       "items": [
+        {
+          "title": "Revising Leontief’s 1919 and 1929 input–output tables",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2780034?af=R",
+          "doi": "10.1080/09535314.2026.2780034",
+          "feed_date": "2026-12-30T08:53:09Z"
+        },
+        {
+          "title": "Stabilizing CES estimates: a bootstrap aggregation approach using Norwegian industry data",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2764679?af=R",
+          "doi": "10.1080/09535314.2026.2764679",
+          "feed_date": "2026-12-29T11:44:43Z"
+        },
         {
           "title": "Who ‘produces’ the tax component of GDP? A cross-country assessment with old and new estimation methods",
           "link": "https://www.tandfonline.com/doi/full/10.1080/09535314.2026.2746610?af=R",
@@ -140,7 +152,7 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "total_feed_items": 25,
@@ -264,12 +276,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2740668?af=R",
           "doi": "10.1080/08911916.2026.2740668",
           "feed_date": "2026-10-15T02:28:59Z"
-        },
-        {
-          "title": "The Expansive Potential of the Public Bank as an Ordinary Instrument of Economic Policy",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2739371?af=R",
-          "doi": "10.1080/08911916.2026.2739371",
-          "feed_date": "2026-10-01T01:54:48Z"
         }
       ],
       "filtered_or_capped": false,
@@ -278,7 +284,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-12-25T12:44:05Z",
       "possibly_stale": false,
       "total_feed_items": 45,
@@ -374,7 +380,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
       "total_feed_items": 110,
@@ -564,12 +570,6 @@
           "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737141?af=R",
           "doi": "10.1080/13563467.2026.2737141",
           "feed_date": "2026-10-04T02:22:45Z"
-        },
-        {
-          "title": "The geoeconomics of wholesale central bank digital currencies: great power rivalry",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737132?af=R",
-          "doi": "10.1080/13563467.2026.2737132",
-          "feed_date": "2026-10-01T09:38:13Z"
         }
       ],
       "filtered_or_capped": false,
@@ -578,7 +578,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -830,10 +830,10 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-29T15:48:45.946405+00:00",
+      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
-      "total_feed_items": 63,
+      "total_feed_items": 64,
       "items": [
         {
           "title": "Time regimes and ecological externalities",
@@ -998,6 +998,12 @@
           "feed_date": null
         },
         {
+          "title": "Hands tied. Are some institutional arrangements more counter-cyclical?",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002249?dgcid=rss_sd_all",
+          "doi": null,
+          "feed_date": null
+        },
+        {
           "title": "Road Expansion, Urban Structure, and Welfare: A Spatial Equilibrium Analysis",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26002225?dgcid=rss_sd_all",
           "doi": null,
@@ -1066,12 +1072,6 @@
         {
           "title": "The profitability of bank capital and household debt",
           "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001803?dgcid=rss_sd_all",
-          "doi": null,
-          "feed_date": null
-        },
-        {
-          "title": "How digital intelligence drives corporate green innovation: Evidence from China",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001773?dgcid=rss_sd_all",
           "doi": null,
           "feed_date": null
         }
