@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T15:13:56.197876+00:00",
+  "generated_utc": "2026-12-31T15:19:23.137273+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "rss_url": "https://academic.oup.com/rss/site_5437/3298.xml",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -112,7 +112,7 @@
     {
       "journal": "Contributions to Political Economy",
       "rss_url": "https://academic.oup.com/rss/site_5445/3306.xml",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "text/xml",
@@ -287,7 +287,7 @@
     {
       "journal": "Economic Systems Research",
       "rss_url": "https://www.tandfonline.com/feed/rss/cesr20",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -579,11 +579,11 @@
     {
       "journal": "International Journal of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/mijp20",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 25,
+      "items_count": 13,
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
       "items": [
@@ -594,7 +594,7 @@
           "doi": "10.1080/08911916.2026.2770189",
           "feed_date": "2026-12-22T07:51:13Z",
           "raw_date": "2026-12-22T07:51:13Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 611-619<br/>. <br/>"
         },
         {
           "title": "Mini-Symposium on the Trump Tariffs: An Introductory Note",
@@ -603,7 +603,7 @@
           "doi": "10.1080/08911916.2026.2770190",
           "feed_date": "2026-12-11T08:01:01Z",
           "raw_date": "2026-12-11T08:01:01Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 555-559<br/>. <br/>"
         },
         {
           "title": "The Trump Tariffs: An Unpleasant Political Economy Rationale",
@@ -612,7 +612,7 @@
           "doi": "10.1080/08911916.2026.2770191",
           "feed_date": "2026-12-11T02:25:53Z",
           "raw_date": "2026-12-11T02:25:53Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 595-602<br/>. <br/>"
         },
         {
           "title": "A Revolution of Falling Expectations: The Macroeconomic Roots of Popular Discontent in the United States",
@@ -621,7 +621,7 @@
           "doi": "10.1080/08911916.2026.2743780",
           "feed_date": "2026-12-10T08:29:53Z",
           "raw_date": "2026-12-10T08:29:53Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 620-677<br/>. <br/>"
         },
         {
           "title": "The Rational Kernel in the Protectionist Shell? The Political Economy of Trump’s Tariffs",
@@ -630,7 +630,7 @@
           "doi": "10.1080/08911916.2026.2770196",
           "feed_date": "2026-12-09T08:17:26Z",
           "raw_date": "2026-12-09T08:17:26Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 560-594<br/>. <br/>"
         },
         {
           "title": "Trump’s Tariffs: All in All, Just Another Brick in Mexico’s Wall?",
@@ -639,7 +639,7 @@
           "doi": "10.1080/08911916.2026.2770192",
           "feed_date": "2026-12-08T05:55:35Z",
           "raw_date": "2026-12-08T05:55:35Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 603-610<br/>. <br/>"
         },
         {
           "title": "Remembering Robert Blecker, 1956-2026",
@@ -648,7 +648,7 @@
           "doi": "10.1080/08911916.2026.2771399",
           "feed_date": "2026-12-06T08:08:16Z",
           "raw_date": "2026-12-06T08:08:16Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 551-554<br/>. <br/>"
         },
         {
           "title": "Systemic Socialism and Iterative Planning: New Approaches to Incentives and the Central–Decentral Interface",
@@ -675,16 +675,7 @@
           "doi": "10.1080/08911916.2026.2751998",
           "feed_date": "2026-11-12T02:34:50Z",
           "raw_date": "2026-11-12T02:34:50Z",
-          "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Beyond the European Chips Act: Mobilizing Public Banks to Solve Europe’s Semiconductor Supply Chain Paradox",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2743824?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2743824",
-          "doi": "10.1080/08911916.2026.2743824",
-          "feed_date": "2026-11-04T10:05:54Z",
-          "raw_date": "2026-11-04T10:05:54Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 736-765<br/>. <br/>"
         },
         {
           "title": "Financing Sustainable Infrastructure and Multilateral Development Banks: The BRICS Experience1",
@@ -693,7 +684,7 @@
           "doi": "10.1080/08911916.2026.2752990",
           "feed_date": "2026-11-02T02:59:39Z",
           "raw_date": "2026-11-02T02:59:39Z",
-          "summary_excerpt": ". <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 717-735<br/>. <br/>"
         },
         {
           "title": "Demand-Led Growth Decomposition and Trade Structures: Towards a Spectrum of Export-Led Models",
@@ -702,25 +693,7 @@
           "doi": "10.1080/08911916.2026.2749874",
           "feed_date": "2026-11-02T02:50:42Z",
           "raw_date": "2026-11-02T02:50:42Z",
-          "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Southern Solutions to Fill Gaps in Global Development and Climate Finance: How the World’s Most Vulnerable Countries Are Deepening a Fourth Wave of Public Banking",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2742355?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2742355",
-          "doi": "10.1080/08911916.2026.2742355",
-          "feed_date": "2026-11-02T02:44:03Z",
-          "raw_date": "2026-11-02T02:44:03Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "Public Banking: Theory, Options and Policy Challenges—An Introductory Note",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2740666?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2740666",
-          "doi": "10.1080/08911916.2026.2740666",
-          "feed_date": "2026-10-29T02:32:01Z",
-          "raw_date": "2026-10-29T02:32:01Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 678-702<br/>. <br/>"
         },
         {
           "title": "Money, State, and the Two Masters: The Political Economy of China's CBDC",
@@ -729,102 +702,30 @@
           "doi": "10.1080/08911916.2026.2750295",
           "feed_date": "2026-10-29T02:00:28Z",
           "raw_date": "2026-10-29T02:00:28Z",
-          "summary_excerpt": ". <br/>"
-        },
-        {
-          "title": "Public Finance: Facilitating Climate Transition under Fundamental Uncertainty Increasing Risk",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2739372?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2739372",
-          "doi": "10.1080/08911916.2026.2739372",
-          "feed_date": "2026-10-22T06:58:35Z",
-          "raw_date": "2026-10-22T06:58:35Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "Public Banks and Systemic Risk: A View From the Circuit",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2737156?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2737156",
-          "doi": "10.1080/08911916.2026.2737156",
-          "feed_date": "2026-10-21T12:36:05Z",
-          "raw_date": "2026-10-21T12:36:05Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "From the Wall Street Consensus to the Sustainable Development Convention—The Multilevel Role of Development Banks",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2743863?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2743863",
-          "doi": "10.1080/08911916.2026.2743863",
-          "feed_date": "2026-10-21T11:49:55Z",
-          "raw_date": "2026-10-21T11:49:55Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "The Role of Public Development Banks in Supporting Sustainable Development: The Case of Banco Da Amazonia",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2740668?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2740668",
-          "doi": "10.1080/08911916.2026.2740668",
-          "feed_date": "2026-10-15T02:28:59Z",
-          "raw_date": "2026-10-15T02:28:59Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "The Expansive Potential of the Public Bank as an Ordinary Instrument of Economic Policy",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2739371?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2739371",
-          "doi": "10.1080/08911916.2026.2739371",
-          "feed_date": "2026-10-01T01:54:48Z",
-          "raw_date": "2026-10-01T01:54:48Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "Public Banks and the Ecological Transition: A Euro Proposal",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2733589?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2733589",
-          "doi": "10.1080/08911916.2026.2733589",
-          "feed_date": "2026-09-29T12:10:50Z",
-          "raw_date": "2026-09-29T12:10:50Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "How to Finance the Transition to Sustainability: A Post-Keynesian Institutionalist Role for Development Banking",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2733591?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2733591",
-          "doi": "10.1080/08911916.2026.2733591",
-          "feed_date": "2026-09-18T04:38:10Z",
-          "raw_date": "2026-09-18T04:38:10Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "The Potential of Public Credit Funds",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2730245?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2730245",
-          "doi": "10.1080/08911916.2026.2730245",
-          "feed_date": "2026-09-15T07:37:07Z",
-          "raw_date": "2026-09-15T07:37:07Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
-        },
-        {
-          "title": "Democratizing Finance: A Proposal for Community-Driven Microbanks to Address Local Needs",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2727348?af=R",
-          "identifier": "doi:10.1080/08911916.2026.2727348",
-          "doi": "10.1080/08911916.2026.2727348",
-          "feed_date": "2026-09-08T07:51:40Z",
-          "raw_date": "2026-09-08T07:51:40Z",
-          "summary_excerpt": "Volume 55, Issue 3, Fall 2026<br/>. <br/>"
+          "summary_excerpt": "Volume 55, Issue 4, Winter 2026, Page 703-716<br/>. <br/>"
         }
       ]
     },
     {
       "journal": "International Review of Applied Economics",
       "rss_url": "https://www.tandfonline.com/feed/rss/cira20",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
-      "items_count": 45,
-      "latest_feed_date": "2026-12-25T12:44:05Z",
+      "items_count": 46,
+      "latest_feed_date": "2026-12-30T05:42:53Z",
       "possibly_stale": false,
       "items": [
+        {
+          "title": "The digital pound and financial stability",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781182?af=R",
+          "identifier": "doi:10.1080/02692171.2026.2781182",
+          "doi": "10.1080/02692171.2026.2781182",
+          "feed_date": "2026-12-30T05:42:53Z",
+          "raw_date": "2026-12-30T05:42:53Z",
+          "summary_excerpt": ". <br/>"
+        },
         {
           "title": "Exploring the relationship between user behaviour and CBDC adoption: digital natives and the digital euro",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781197?af=R",
@@ -1235,7 +1136,7 @@
     {
       "journal": "New Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/cnpe20",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -2238,7 +2139,7 @@
     {
       "journal": "Review of Political Economy",
       "rss_url": "https://www.tandfonline.com/feed/rss/crpe20",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/xml;charset=UTF-8",
@@ -3763,7 +3664,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "rss_url": "https://rss.sciencedirect.com/publication/science/0954349X",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "status": "ok",
       "http_status": 200,
       "content_type": "application/rss+xml",

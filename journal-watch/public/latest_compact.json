@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T15:13:56.197876+00:00",
+  "generated_utc": "2026-12-31T15:19:23.137273+00:00",
   "status": "ok",
   "ok_feeds": 8,
   "total_feeds": 8,
@@ -9,7 +9,7 @@
     {
       "journal": "Cambridge Journal of Economics",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-11-30T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 10,
@@ -75,7 +75,7 @@
     {
       "journal": "Contributions to Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-08-18T00:00:00Z",
       "possibly_stale": true,
       "total_feed_items": 18,
@@ -86,7 +86,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-12-30T08:53:09Z",
       "possibly_stale": false,
       "total_feed_items": 31,
@@ -152,10 +152,10 @@
     {
       "journal": "International Journal of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-12-22T07:51:13Z",
       "possibly_stale": false,
-      "total_feed_items": 25,
+      "total_feed_items": 13,
       "items": [
         {
           "title": "Neither Trump nor NAFTA: The Promise of Heterodox Trade Economics",
@@ -218,12 +218,6 @@
           "feed_date": "2026-11-12T02:34:50Z"
         },
         {
-          "title": "Beyond the European Chips Act: Mobilizing Public Banks to Solve Europe’s Semiconductor Supply Chain Paradox",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2743824?af=R",
-          "doi": "10.1080/08911916.2026.2743824",
-          "feed_date": "2026-11-04T10:05:54Z"
-        },
-        {
           "title": "Financing Sustainable Infrastructure and Multilateral Development Banks: The BRICS Experience1",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2752990?af=R",
           "doi": "10.1080/08911916.2026.2752990",
@@ -236,46 +230,10 @@
           "feed_date": "2026-11-02T02:50:42Z"
         },
         {
-          "title": "Southern Solutions to Fill Gaps in Global Development and Climate Finance: How the World’s Most Vulnerable Countries Are Deepening a Fourth Wave of Public Banking",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2742355?af=R",
-          "doi": "10.1080/08911916.2026.2742355",
-          "feed_date": "2026-11-02T02:44:03Z"
-        },
-        {
-          "title": "Public Banking: Theory, Options and Policy Challenges—An Introductory Note",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2740666?af=R",
-          "doi": "10.1080/08911916.2026.2740666",
-          "feed_date": "2026-10-29T02:32:01Z"
-        },
-        {
           "title": "Money, State, and the Two Masters: The Political Economy of China's CBDC",
           "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2750295?af=R",
           "doi": "10.1080/08911916.2026.2750295",
           "feed_date": "2026-10-29T02:00:28Z"
-        },
-        {
-          "title": "Public Finance: Facilitating Climate Transition under Fundamental Uncertainty Increasing Risk",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2739372?af=R",
-          "doi": "10.1080/08911916.2026.2739372",
-          "feed_date": "2026-10-22T06:58:35Z"
-        },
-        {
-          "title": "Public Banks and Systemic Risk: A View From the Circuit",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2737156?af=R",
-          "doi": "10.1080/08911916.2026.2737156",
-          "feed_date": "2026-10-21T12:36:05Z"
-        },
-        {
-          "title": "From the Wall Street Consensus to the Sustainable Development Convention—The Multilevel Role of Development Banks",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2743863?af=R",
-          "doi": "10.1080/08911916.2026.2743863",
-          "feed_date": "2026-10-21T11:49:55Z"
-        },
-        {
-          "title": "The Role of Public Development Banks in Supporting Sustainable Development: The Case of Banco Da Amazonia",
-          "link": "https://www.tandfonline.com/doi/full/10.1080/08911916.2026.2740668?af=R",
-          "doi": "10.1080/08911916.2026.2740668",
-          "feed_date": "2026-10-15T02:28:59Z"
         }
       ],
       "filtered_or_capped": false,
@@ -284,11 +242,17 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
-      "latest_feed_date": "2026-12-25T12:44:05Z",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
+      "latest_feed_date": "2026-12-30T05:42:53Z",
       "possibly_stale": false,
-      "total_feed_items": 45,
+      "total_feed_items": 46,
       "items": [
+        {
+          "title": "The digital pound and financial stability",
+          "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781182?af=R",
+          "doi": "10.1080/02692171.2026.2781182",
+          "feed_date": "2026-12-30T05:42:53Z"
+        },
         {
           "title": "Exploring the relationship between user behaviour and CBDC adoption: digital natives and the digital euro",
           "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781197?af=R",
@@ -380,7 +344,7 @@
     {
       "journal": "New Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-12-22T03:52:18Z",
       "possibly_stale": false,
       "total_feed_items": 110,
@@ -578,7 +542,7 @@
     {
       "journal": "Review of Political Economy",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": "2026-12-17T09:04:26Z",
       "possibly_stale": false,
       "total_feed_items": 168,
@@ -830,7 +794,7 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "checked_utc": "2026-12-30T15:13:56.197876+00:00",
+      "checked_utc": "2026-12-31T15:19:23.137273+00:00",
       "latest_feed_date": null,
       "possibly_stale": true,
       "total_feed_items": 64,

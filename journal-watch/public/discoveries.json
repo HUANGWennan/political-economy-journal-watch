@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T15:13:56.197876Z",
-  "total_historical_articles": 582,
-  "new_this_run": 3,
+  "generated_utc": "2026-12-31T15:19:23.137273Z",
+  "total_historical_articles": 583,
+  "new_this_run": 1,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
-    "Economic Systems Research": 2,
+    "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 0,
+    "International Review of Applied Economics": 1,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
-    "Structural Change and Economic Dynamics": 1
+    "Structural Change and Economic Dynamics": 0
   },
   "feeds": [
     {
@@ -27,7 +27,7 @@
     {
       "journal": "Economic Systems Research",
       "status": "ok",
-      "new": 2
+      "new": 0
     },
     {
       "journal": "International Journal of Political Economy",
@@ -37,7 +37,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "journal": "New Political Economy",
@@ -52,11 +52,20 @@
     {
       "journal": "Structural Change and Economic Dynamics",
       "status": "ok",
-      "new": 1
+      "new": 0
     }
   ],
   "recent_window_days": 45,
   "recent_discoveries": [
+    {
+      "id": "6d8e8553dd7e141d29cc57a0",
+      "journal": "International Review of Applied Economics",
+      "title": "The digital pound and financial stability",
+      "doi": "10.1080/02692171.2026.2781182",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/02692171.2026.2781182?af=R",
+      "feed_date": "2026-12-30T05:42:53Z",
+      "first_seen_utc": "2026-12-31T15:19:23.137273Z"
+    },
     {
       "id": "7d302f1db5e5817377f731ff",
       "journal": "Economic Systems Research",
