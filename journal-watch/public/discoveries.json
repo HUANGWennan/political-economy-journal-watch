@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-31T15:19:23.137273Z",
+  "generated_utc": "2027-01-01T15:51:09.930427Z",
   "total_historical_articles": 583,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "new_by_journal": {
     "Cambridge Journal of Economics": 0,
     "Contributions to Political Economy": 0,
     "Economic Systems Research": 0,
     "International Journal of Political Economy": 0,
-    "International Review of Applied Economics": 1,
+    "International Review of Applied Economics": 0,
     "New Political Economy": 0,
     "Review of Political Economy": 0,
     "Structural Change and Economic Dynamics": 0
@@ -37,7 +37,7 @@
     {
       "journal": "International Review of Applied Economics",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "journal": "New Political Economy",
@@ -929,15 +929,6 @@
       "link": "https://www.sciencedirect.com/science/article/pii/S0954349X26001955?dgcid=rss_sd_all",
       "feed_date": null,
       "first_seen_utc": "2026-11-17T16:55:22.367283Z"
-    },
-    {
-      "id": "a84ccb7b5c2289b680aaad2a",
-      "journal": "New Political Economy",
-      "title": "Illiberal gateways and hubs: Chinese push and European pull in Hungary and Serbia",
-      "doi": "10.1080/13563467.2026.2751109",
-      "link": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2751109?af=R",
-      "feed_date": "2026-11-15T05:27:38Z",
-      "first_seen_utc": "2026-11-16T17:04:11.861981Z"
     }
   ],
   "note": "Observed in RSS; verify publisher first-online dates and deduplicate against previous ChatGPT reports."
